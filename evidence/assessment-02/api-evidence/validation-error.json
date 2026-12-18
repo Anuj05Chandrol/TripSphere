@@ -1,0 +1,23 @@
+{
+  "capturedAt": "2026-12-05T09:48:49.077201+00:00",
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:4100/api/v1/properties?guests=20",
+    "payload": null
+  },
+  "status": 422,
+  "expected": 422,
+  "response": {
+    "error": "Check the submitted fields",
+    "fields": [
+      {
+        "path": [
+          "guests"
+        ],
+        "message": "Too big: expected number to be <=12"
+      }
+    ],
+    "requestId": "c51f91ac-be3f-482e-ba0e-1cdcb5933306"
+  },
+  "passed": true
+}

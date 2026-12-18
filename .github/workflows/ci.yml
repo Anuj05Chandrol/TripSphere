@@ -1,0 +1,16 @@
+name: Local CI reference
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: ./scripts/install-local.ps1
+      - run: ./scripts/start-all.ps1
+      - run: ./scripts/test-all.ps1

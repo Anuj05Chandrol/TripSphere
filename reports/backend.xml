@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="8" failures="0" errors="0" time="1.5850058">
+    <testsuite name="tests/booking.test.ts" timestamp="2026-12-05T09:47:34.655Z" hostname="Anuj" tests="8" failures="0" errors="0" skipped="0" time="1.5850058">
+        <testcase classname="tests/booking.test.ts" name="PostgreSQL reservation capstone &gt; serializes overlapping holds, permits adjacent dates, and restores inventory" time="0.2643804">
+        </testcase>
+        <testcase classname="tests/booking.test.ts" name="PostgreSQL reservation capstone &gt; expires holds, rejects mismatched and unsigned callbacks, and handles payment failures" time="0.097287">
+        </testcase>
+        <testcase classname="tests/booking.test.ts" name="PostgreSQL reservation capstone &gt; enforces the PostgreSQL overlap constraint even for direct writes" time="0.0516925">
+        </testcase>
+        <testcase classname="tests/booking.test.ts" name="Application contracts &gt; validates search and serves live API documentation" time="0.0438162">
+        </testcase>
+        <testcase classname="tests/booking.test.ts" name="Application contracts &gt; scopes itinerary operations and restricts administrator operations" time="0.0653556">
+        </testcase>
+        <testcase classname="tests/booking.test.ts" name="Application contracts &gt; rotates refresh tokens and revokes the previous access token" time="0.0622035">
+        </testcase>
+        <testcase classname="tests/booking.test.ts" name="Application contracts &gt; reconciles local supplier responses and recovers from provider failures" time="0.6378861">
+        </testcase>
+        <testcase classname="tests/booking.test.ts" name="Application contracts &gt; records an administrator incident and an auditable recovery" time="0.0281857">
+        </testcase>
+    </testsuite>
+</testsuites>

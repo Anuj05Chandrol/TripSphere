@@ -1,0 +1,61 @@
+{
+  "capturedAt": "2026-12-05T09:48:49.075637+00:00",
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:4100/api/v1/properties?q=Lisbon",
+    "payload": null
+  },
+  "status": 200,
+  "expected": 200,
+  "response": [
+    {
+      "id": 1,
+      "name": "The Alfama House",
+      "description": "An intimate stay in Lisbon with thoughtful spaces for slow mornings and easy days exploring Portugal.",
+      "rating": 4.9,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Terrace"
+      ],
+      "destination": "Lisbon",
+      "country": "Portugal",
+      "nightly_cents": 12000,
+      "available_rooms": 3,
+      "score": 10.31
+    },
+    {
+      "id": 3,
+      "name": "Miradouro Hotel",
+      "description": "An intimate stay in Lisbon with thoughtful spaces for slow mornings and easy days exploring Portugal.",
+      "rating": 4.8,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Terrace"
+      ],
+      "destination": "Lisbon",
+      "country": "Portugal",
+      "nightly_cents": 14000,
+      "available_rooms": 3,
+      "score": 10.07
+    },
+    {
+      "id": 2,
+      "name": "Casa da Luz",
+      "description": "An intimate stay in Lisbon with thoughtful spaces for slow mornings and easy days exploring Portugal.",
+      "rating": 4.7,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Pool"
+      ],
+      "destination": "Lisbon",
+      "country": "Portugal",
+      "nightly_cents": 13000,
+      "available_rooms": 3,
+      "score": 9.89
+    }
+  ],
+  "passed": true
+}

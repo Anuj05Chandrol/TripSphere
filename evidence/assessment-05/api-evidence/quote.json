@@ -1,0 +1,29 @@
+{
+  "capturedAt": "2026-12-05T09:48:49.171503+00:00",
+  "request": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8100/v1/quote",
+    "payload": {
+      "start": "2027-01-08",
+      "end": "2027-01-11",
+      "base": "100",
+      "guests": 2,
+      "capacity": 4
+    }
+  },
+  "status": 200,
+  "expected": 200,
+  "response": {
+    "nights": [
+      "115.00",
+      "115.00",
+      "100.00"
+    ],
+    "subtotal": "330.00",
+    "discount": "0.00",
+    "tax": "39.60",
+    "total": "369.60",
+    "total_cents": 36960
+  },
+  "passed": true
+}

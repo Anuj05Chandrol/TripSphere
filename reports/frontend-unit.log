@@ -1,0 +1,12 @@
+
+ RUN  v4.1.12 D:/Ayush/Assessment 11/TripSphere
+      Coverage enabled with v8
+
+ ✓ frontend/tests/form.test.tsx (4 tests) 464ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  15:15:49
+   Duration  2.82s (transform 117ms, setup 0ms, import 695ms, tests 464ms, environment 1.31s)
+
+JUNIT report written to D:/Ayush/Assessment 11/TripSphere/reports/frontend.xml

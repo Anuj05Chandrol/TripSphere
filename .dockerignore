@@ -1,0 +1,14 @@
+**/node_modules
+**/.next
+**/__pycache__
+.tools
+.tmp
+.venv
+.env
+.git
+database/data*
+logs
+reports
+evidence
+test-results
+playwright-report

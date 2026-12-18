@@ -1,0 +1,250 @@
+No broken requirements found.
+tripsphere@ D:\Ayush\Assessment 11\TripSphere
+├── @playwright/test@1.65.2
+├─┬ @tripsphere/backend@ -> .\backend
+│ ├── @types/express@5.0.6
+│ ├── @types/jsonwebtoken@9.0.10
+│ ├── @types/node@24.19.4
+│ ├── @types/pg@8.23.1
+│ ├── @types/supertest@6.0.3
+│ ├── @types/swagger-ui-express@4.1.8
+│ ├── bullmq@5.81.6
+│ ├── express-rate-limit@8.7.5
+│ ├── express@5.3.0
+│ ├── helmet@8.3.0
+│ ├── jsonwebtoken@9.0.3
+│ ├── pg@8.23.1
+│ ├── pino@10.4.0
+│ ├── supertest@7.3.2
+│ ├── swagger-ui-express@5.0.1
+│ ├── tsx@4.23.15
+│ └── zod@4.6.7
+├─┬ @tripsphere/frontend@ -> .\frontend
+│ ├── @hookform/resolvers@5.9.2
+│ ├── @tailwindcss/postcss@4.3.5
+│ ├── @tanstack/react-query@5.108.4
+│ ├── @testing-library/react@16.3.3
+│ ├── @types/node@24.19.4 deduped
+│ ├── @types/react-dom@19.3.0
+│ ├── @types/react@19.3.3
+│ ├── jsdom@28.1.0
+│ ├── lucide-react@0.575.0
+│ ├── next@16.5.0
+│ ├── react-dom@19.3.1
+│ ├── react-hook-form@7.92.0
+│ ├── react@19.3.1
+│ ├── recharts@3.11.3
+│ ├── tailwindcss@4.3.5
+│ └── zod@4.6.7 deduped
+├── @typescript-eslint/parser@8.74.0
+├── @vitest/coverage-v8@4.1.12
+├── eslint@10.16.0
+├── typescript@5.9.3
+└── vitest@4.1.12
+
+All checks passed!
+
+> test
+> vitest run -t Application contracts
+
+
+ RUN  v4.1.12 D:/Ayush/Assessment 11/TripSphere/backend
+
+{"level":30,"time":1796463972796,"requestId":"a7f9f78e-7d61-4ab8-8a30-c9e001a43f6c","method":"POST","status":200,"durationMs":299}
+{"level":30,"time":1796463972802,"requestId":"baad1106-89db-4eef-8bb5-ce3fdae27a09","method":"POST","status":200,"durationMs":285}
+{"level":30,"time":1796463972803,"requestId":"2fa26c6d-a542-40b0-8edf-c1792d34335e","method":"POST","status":200,"durationMs":284}
+{"level":30,"time":1796463972803,"requestId":"c1d6947b-c434-479c-8e7e-0bdc0472fa01","method":"POST","status":200,"durationMs":285}
+{"level":30,"time":1796463972804,"requestId":"59a1df1c-6e38-4fed-8b72-7389cf12a6f9","method":"POST","status":200,"durationMs":288}
+{"level":30,"time":1796463972880,"requestId":"ac88e3b6-c44b-4baa-b5d6-6a299c0b828f","method":"GET","status":422,"durationMs":2}
+{"level":30,"time":1796463972908,"requestId":"2154c51d-67d9-41c8-960a-e3d02533510b","method":"GET","status":200,"durationMs":26}
+{"level":30,"time":1796463972953,"requestId":"de33bddb-fdcd-4653-8894-33a856300915","method":"GET","status":200,"durationMs":42}
+{"level":30,"time":1796463972957,"requestId":"33f9ae1b-8dba-461e-b067-c766cc110a9a","method":"GET","status":200,"durationMs":0}
+{"level":30,"time":1796463972961,"requestId":"7b55d495-b51f-4105-a281-0ee2260ac8b4","method":"GET","status":200,"durationMs":1}
+{"level":30,"time":1796463972964,"requestId":"bde395b2-d679-4837-a569-bf90a0b61dc8","method":"GET","status":401,"durationMs":1}
+{"level":30,"time":1796463972991,"requestId":"c7fb1e11-b9d1-4d6b-badf-d1dfdb393614","method":"POST","status":201,"durationMs":24}
+{"level":30,"time":1796463973004,"requestId":"b76c7497-054a-4b19-9f26-f0c8b33c2d06","method":"GET","status":200,"durationMs":12}
+{"level":30,"time":1796463973012,"requestId":"1d0f50cf-496c-455b-8cae-0196c5b8def1","method":"PATCH","status":404,"durationMs":5}
+{"level":30,"time":1796463973018,"requestId":"cdba6d4b-38d1-4e47-b234-3337a348cabd","method":"PATCH","status":200,"durationMs":5}
+{"level":30,"time":1796463973023,"requestId":"54c6acc6-a557-407a-8328-c060d92dec30","method":"DELETE","status":404,"durationMs":3}
+{"level":30,"time":1796463973029,"requestId":"6d94c21c-ad19-4dc6-9180-0bcc6e2a9a09","method":"DELETE","status":200,"durationMs":4}
+{"level":30,"time":1796463973033,"requestId":"f17355f4-1c4b-4bd6-b380-c0f75708f6f5","method":"GET","status":403,"durationMs":2}
+{"level":30,"time":1796463973036,"requestId":"b4f824f4-6103-4b04-bf1a-a74fa30f1311","method":"GET","status":403,"durationMs":2}
+{"level":30,"time":1796463973040,"requestId":"4a5e2c5a-4e63-447d-ad13-ef2756e32224","method":"GET","status":403,"durationMs":2}
+{"level":30,"time":1796463973044,"requestId":"167d7cfc-1d7a-40d5-87e0-cf3ac2109962","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463973129,"requestId":"e51a0f57-f0b7-46a9-af5d-13d61768feb7","method":"POST","status":200,"durationMs":83}
+{"level":30,"time":1796463973139,"requestId":"e245cf61-b906-4837-9a3f-df2c20f9d572","method":"POST","status":200,"durationMs":7}
+{"level":30,"time":1796463973142,"requestId":"2f9d4313-df2f-4d53-badc-7290f4ba4e3b","method":"GET","status":401,"durationMs":2}
+{"level":30,"time":1796463973147,"requestId":"4057416a-980d-4779-a555-618d24527230","method":"POST","status":200,"durationMs":3}
+{"level":30,"time":1796463973151,"requestId":"fb18858b-f091-4621-bc5e-8d9ff7819e32","method":"GET","status":401,"durationMs":2}
+{"level":30,"time":1796463973171,"requestId":"d5e18770-4324-4b64-b1bf-20140be70002","method":"POST","status":404,"durationMs":5}
+{"level":30,"time":1796463973204,"requestId":"173999dc-58c4-48ae-82ba-b29a3c6d59b4","method":"POST","status":200,"durationMs":31}
+{"level":30,"time":1796463973357,"requestId":"cf2c6f97-b47f-47dd-b7f9-036ce129051c","method":"POST","status":503,"durationMs":151}
+{"level":30,"time":1796463973793,"requestId":"de187878-d383-426f-8d47-a5057bf72efa","method":"POST","status":503,"durationMs":434}
+{"level":30,"time":1796463973822,"requestId":"a52e1f57-b39c-4fa7-9803-c2654f15a513","method":"POST","status":200,"durationMs":26}
+{"level":30,"time":1796463973826,"requestId":"8cb9dca4-075f-4b34-872e-d9fb29165ccb","method":"POST","status":403,"durationMs":2}
+{"level":30,"time":1796463973847,"requestId":"7abbd185-a9f8-44f9-af00-a7d8d29ebd47","method":"POST","status":201,"durationMs":18}
+{"level":30,"time":1796463973864,"requestId":"2de78b36-7501-4835-bc75-3c418d68d449","method":"PATCH","status":200,"durationMs":15}
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 3 skipped (8)
+   Start at  15:16:11
+   Duration  2.28s (transform 94ms, setup 0ms, import 626ms, tests 1.49s, environment 0ms)
+
+============================= test session starts =============================
+platform win32 -- Python 3.11.0, pytest-8.4.1, pluggy-1.7.0
+rootdir: D:\Ayush\Assessment 11\TripSphere
+plugins: anyio-4.16.0
+collected 10 items
+
+python-services\tests\test_services.py ..........                        [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:51
+  D:\Ayush\Assessment 11\TripSphere\.venv\Lib\site-packages\starlette\testclient.py:51: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+-- generated xml file: D:\Ayush\Assessment 11\TripSphere\reports\python.xml ---
+======================== 10 passed, 1 warning in 0.62s ========================
+
+ RUN  v4.1.12 D:/Ayush/Assessment 11/TripSphere
+      Coverage enabled with v8
+
+ ✓ frontend/tests/form.test.tsx (4 tests) 452ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  15:16:15
+   Duration  2.19s (transform 79ms, setup 0ms, import 507ms, tests 452ms, environment 942ms)
+
+JUNIT report written to D:/Ayush/Assessment 11/TripSphere/reports/frontend.xml
+
+> test
+> vitest run --reporter=default --reporter=junit --outputFile.junit=../reports/backend.xml --coverage.enabled --coverage.include=src/**/*.ts --coverage.reporter=json-summary --coverage.reportsDirectory=../reports/backend-coverage
+
+
+ RUN  v4.1.12 D:/Ayush/Assessment 11/TripSphere/backend
+      Coverage enabled with v8
+
+{"level":30,"time":1796463979757,"requestId":"2805e0e8-2fd3-46b5-b01c-b5c6f083a194","method":"POST","status":200,"durationMs":287}
+{"level":30,"time":1796463979763,"requestId":"d50b1a3d-7112-4d44-b141-0109cf2f4ed3","method":"POST","status":200,"durationMs":273}
+{"level":30,"time":1796463979763,"requestId":"ec413c25-61ed-40f6-b697-470b7415204a","method":"POST","status":200,"durationMs":272}
+{"level":30,"time":1796463979764,"requestId":"e28cf072-a522-4627-94ea-1b9c63bb5f72","method":"POST","status":200,"durationMs":275}
+{"level":30,"time":1796463979764,"requestId":"60fce3a4-7508-4e58-b5d2-3a9e07017148","method":"POST","status":200,"durationMs":274}
+{"level":30,"time":1796463979885,"requestId":"ae6fc7ac-4199-434e-8da6-3159b5778e66","method":"POST","status":201,"durationMs":87}
+{"level":30,"time":1796463979892,"requestId":"ce8dbb05-3878-4439-8019-fb8d6eedfeb6","method":"POST","status":409,"durationMs":93}
+{"level":30,"time":1796463979905,"requestId":"9d0073c6-b8d7-4a18-8da3-6d5431003d1a","method":"POST","status":201,"durationMs":9}
+{"level":30,"time":1796463979914,"requestId":"2233d6a2-6c9b-4515-9222-5c4ff76b71a7","method":"POST","status":409,"durationMs":7}
+{"level":30,"time":1796463979958,"requestId":"6642179f-a12a-4057-810b-9bc44a972c8f","method":"POST","status":201,"durationMs":42}
+{"level":30,"time":1796463979963,"requestId":"39f6a34b-210a-4630-b4b9-b1307ef9e868","method":"POST","status":422,"durationMs":3}
+{"level":30,"time":1796463979982,"requestId":"713b8ea2-6e80-4f7a-887b-e8ba8a5dc65a","method":"GET","status":404,"durationMs":17}
+{"level":30,"time":1796463979988,"requestId":"86c4592f-aa91-4035-9936-8a4498252769","method":"GET","status":404,"durationMs":4}
+{"level":30,"time":1796463979994,"requestId":"61154f14-d060-4862-9635-a10899c147f4","method":"GET","status":200,"durationMs":4}
+{"level":30,"time":1796463980000,"requestId":"fceb6799-44c8-4d32-9797-4c84350f8bb0","method":"GET","status":200,"durationMs":3}
+{"level":30,"time":1796463980008,"requestId":"b894a0ae-851d-47f8-a09f-18b905ee4026","method":"POST","status":404,"durationMs":6}
+{"level":30,"time":1796463980017,"requestId":"5fa9cb4a-4749-42e9-9f24-8fe704e43350","method":"POST","status":403,"durationMs":6}
+{"level":30,"time":1796463980021,"requestId":"a61492a7-9a73-4053-9258-b09260904a01","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463980025,"requestId":"3d00081e-ce01-4ff6-8370-07afd3b595bf","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463980068,"requestId":"4fc362ab-de84-48f6-a051-2bd7b13726fc","method":"POST","status":200,"durationMs":41}
+{"level":50,"time":1796463980076,"requestId":"d5742412-c74a-4656-ba99-b2816a0dc249","status":503}
+{"level":30,"time":1796463980076,"requestId":"d5742412-c74a-4656-ba99-b2816a0dc249","method":"POST","status":503,"durationMs":4}
+{"level":30,"time":1796463980082,"requestId":"6edd99f7-4321-4504-82cc-7587ac42a3a4","method":"GET","status":200,"durationMs":4}
+{"level":30,"time":1796463980086,"requestId":"b1f3cb39-2d4c-471b-b000-67e274101444","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463980116,"requestId":"c50f6af6-7042-4a1e-a0c0-9a77b9ee3c30","method":"POST","status":200,"durationMs":29}
+{"level":30,"time":1796463980128,"requestId":"e75f87fc-3fd3-416f-98b1-3ef8d6652ea0","method":"POST","status":200,"durationMs":9}
+{"level":30,"time":1796463980136,"requestId":"3a45ec18-3d59-4d9c-b93b-9a071da77edf","method":"GET","status":200,"durationMs":3}
+{"level":30,"time":1796463980170,"requestId":"01cd0c22-287c-49a2-8952-3b1d8316e8de","method":"POST","status":201,"durationMs":31}
+{"level":30,"time":1796463980200,"requestId":"8f7e36bc-ee57-4426-9939-2ef184514e4f","method":"POST","status":201,"durationMs":27}
+{"level":30,"time":1796463980206,"requestId":"b2be6105-9be0-4bcd-b01e-b6264851fca3","method":"GET","status":200,"durationMs":3}
+{"level":50,"time":1796463980233,"requestId":"b758aefa-a12d-4fb2-9496-5bf96b57754c","status":504}
+{"level":30,"time":1796463980233,"requestId":"b758aefa-a12d-4fb2-9496-5bf96b57754c","method":"POST","status":504,"durationMs":26}
+{"level":50,"time":1796463980244,"requestId":"e58b2937-3ce2-457d-b347-a1b0bf10bc54","status":502}
+{"level":30,"time":1796463980245,"requestId":"e58b2937-3ce2-457d-b347-a1b0bf10bc54","method":"POST","status":502,"durationMs":9}
+{"level":30,"time":1796463980250,"requestId":"54db13d1-15f9-4a35-aa05-113a8a0f0d56","method":"POST","status":401,"durationMs":1}
+{"level":30,"time":1796463980257,"requestId":"58228959-2097-401f-8ddb-ea84a8a417aa","method":"POST","status":409,"durationMs":5}
+{"level":30,"time":1796463980276,"requestId":"96885e52-0119-491a-96f9-2c9856b717cb","method":"POST","status":200,"durationMs":17}
+{"level":30,"time":1796463980282,"requestId":"b9d31f31-1302-47ed-8635-403ac3f0e2bd","method":"POST","status":409,"durationMs":4}
+{"level":30,"time":1796463980308,"requestId":"a5b94afb-aab7-486e-ab6d-960b3b0fa328","method":"POST","status":201,"durationMs":23}
+{"level":30,"time":1796463980325,"requestId":"0e64c0e5-ad2f-43ee-b69e-bb9d91fc0145","method":"POST","status":200,"durationMs":11}
+{"level":30,"time":1796463980328,"requestId":"4d6001ad-2dd1-44ac-bc55-d47c3a17d268","method":"GET","status":422,"durationMs":1}
+{"level":30,"time":1796463980336,"requestId":"94260d0a-8522-4fc5-a89a-5500305643e1","method":"GET","status":200,"durationMs":7}
+{"level":30,"time":1796463980353,"requestId":"a77f07e3-d6fb-44cd-b33c-42b645361470","method":"GET","status":200,"durationMs":15}
+{"level":30,"time":1796463980356,"requestId":"b4203276-ed66-4cf4-a366-b0429a729e8b","method":"GET","status":200,"durationMs":0}
+{"level":30,"time":1796463980359,"requestId":"8276f766-f2fc-4b21-9bd6-aedfbf83dcbd","method":"GET","status":200,"durationMs":1}
+{"level":30,"time":1796463980362,"requestId":"430d679e-96fb-461b-ba53-eb10863aafe7","method":"GET","status":401,"durationMs":0}
+{"level":30,"time":1796463980372,"requestId":"dae9a193-2b8b-4038-a444-f51c3ab0722f","method":"POST","status":201,"durationMs":7}
+{"level":30,"time":1796463980378,"requestId":"4a5af997-801a-4f54-99ea-68f20ffa40e7","method":"GET","status":200,"durationMs":4}
+{"level":30,"time":1796463980383,"requestId":"77c1fc8c-2d92-4a94-804e-0956abc0f227","method":"PATCH","status":404,"durationMs":3}
+{"level":30,"time":1796463980390,"requestId":"892747b1-f492-430b-847d-58347acdb2e4","method":"PATCH","status":200,"durationMs":5}
+{"level":30,"time":1796463980395,"requestId":"6bb7ab20-c7be-4bf6-a1c2-0c4f398e032c","method":"DELETE","status":404,"durationMs":2}
+{"level":30,"time":1796463980401,"requestId":"b473f13c-eb25-4a4f-8195-60e2867d192e","method":"DELETE","status":200,"durationMs":4}
+{"level":30,"time":1796463980405,"requestId":"d110e084-b79f-4371-bfe3-a795df3d1826","method":"GET","status":403,"durationMs":2}
+{"level":30,"time":1796463980409,"requestId":"0af83bba-439d-403b-9fb2-4f6fa319273c","method":"GET","status":403,"durationMs":2}
+{"level":30,"time":1796463980413,"requestId":"1c5af465-d122-491c-9a8d-a756e6c595f9","method":"GET","status":403,"durationMs":2}
+{"level":30,"time":1796463980418,"requestId":"e1998b23-b652-4b3d-a2c3-6f688e97cde7","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463980455,"requestId":"896598b6-4fe4-4496-ba14-4e9cef4c42d5","method":"POST","status":200,"durationMs":34}
+{"level":30,"time":1796463980465,"requestId":"b33fb3fa-cf9c-4fd0-b266-4bd5cc92e214","method":"POST","status":200,"durationMs":8}
+{"level":30,"time":1796463980470,"requestId":"73ac95a5-85e8-4972-82cb-5d6af9ffe938","method":"GET","status":401,"durationMs":2}
+{"level":30,"time":1796463980478,"requestId":"e76476ca-5289-4450-804d-2ef4f2677804","method":"POST","status":200,"durationMs":7}
+{"level":30,"time":1796463980483,"requestId":"6c21b728-3948-4fb1-aa92-25bc53ce2ab4","method":"GET","status":401,"durationMs":2}
+{"level":30,"time":1796463980495,"requestId":"222f151c-b416-49b4-8a40-cf73a05f9c02","method":"POST","status":404,"durationMs":5}
+{"level":30,"time":1796463980521,"requestId":"91a72d56-9559-413c-81e6-e3a7d1ffafea","method":"POST","status":200,"durationMs":24}
+{"level":30,"time":1796463980662,"requestId":"4f7aac3e-2151-4b71-a7a6-ccf181045189","method":"POST","status":503,"durationMs":139}
+{"level":30,"time":1796463981098,"requestId":"3bf7767a-6b25-4252-a9eb-5636ce13bf43","method":"POST","status":503,"durationMs":434}
+{"level":30,"time":1796463981126,"requestId":"26aed012-7822-42f7-b00c-ee18a2bb4e5e","method":"POST","status":200,"durationMs":19}
+{"level":30,"time":1796463981130,"requestId":"954ccca7-b7fc-49fa-98c0-0fa6f927ae09","method":"POST","status":403,"durationMs":2}
+{"level":30,"time":1796463981139,"requestId":"735281be-5ef0-4895-b52d-254037b197cd","method":"POST","status":201,"durationMs":7}
+{"level":30,"time":1796463981148,"requestId":"4da9cfe5-c7ad-4c7d-835d-60f9d1ea41bd","method":"PATCH","status":200,"durationMs":8}
+ ✓ tests/booking.test.ts (8 tests) 1729ms
+     ✓ serializes overlapping holds, permits adjacent dates, and restores inventory  343ms
+     ✓ reconciles local supplier responses and recovers from provider failures  643ms
+
+ Test Files  1 passed (1)
+      Tests  8 passed (8)
+   Start at  15:16:18
+   Duration  2.57s (transform 84ms, setup 0ms, import 577ms, tests 1.73s, environment 0ms)
+
+JUNIT report written to D:/Ayush/Assessment 11/TripSphere/reports/backend.xml
+
+Running 8 tests using 1 worker
+
+
+(node:30952) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[1/8] [desktop] › tests\e2e\travel.spec.ts:10:1 › searches the catalog and opens a property
+[2/8] [desktop] › tests\e2e\travel.spec.ts:30:1 › signs in as property manager and loads workspace
+[3/8] [desktop] › tests\e2e\travel.spec.ts:43:1 › traveler holds a room, pays, and receives a cancellation refund
+[4/8] [desktop] › tests\e2e\travel.spec.ts:67:1 › opens support and administration views and live Swagger
+(node:10872) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[5/8] [mobile] › tests\e2e\travel.spec.ts:10:1 › searches the catalog and opens a property
+[6/8] [mobile] › tests\e2e\travel.spec.ts:30:1 › signs in as property manager and loads workspace
+[7/8] [mobile] › tests\e2e\travel.spec.ts:43:1 › traveler holds a room, pays, and receives a cancellation refund
+[8/8] [mobile] › tests\e2e\travel.spec.ts:67:1 › opens support and administration views and live Swagger
+  8 passed (20.8s)
+
+> typecheck
+> tsc --noEmit
+
+
+> typecheck
+> tsc --noEmit
+
+tests/form.test.tsx(27,61): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(role: ByRoleMatcher, options?: ByRoleOptions | undefined): HTMLElement', gave the following error.
+    Object literal may only specify known properties, and 'exact' does not exist in type 'ByRoleOptions'.
+  Overload 2 of 2, '(role: ByRoleMatcher, options?: ByRoleOptions | undefined): HTMLElement', gave the following error.
+    Object literal may only specify known properties, and 'exact' does not exist in type 'ByRoleOptions'.
+tests/form.test.tsx(42,59): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(role: ByRoleMatcher, options?: ByRoleOptions | undefined, waitForElementOptions?: waitForOptions | undefined): Promise<HTMLElement>', gave the following error.
+    Object literal may only specify known properties, and 'exact' does not exist in type 'ByRoleOptions'.
+  Overload 2 of 2, '(role: ByRoleMatcher, options?: ByRoleOptions | undefined, waitForElementOptions?: waitForOptions | undefined): Promise<HTMLElement>', gave the following error.
+    Object literal may only specify known properties, and 'exact' does not exist in type 'ByRoleOptions'.
+npm error Lifecycle script `typecheck` failed with error:
+npm error code 2
+npm error path D:\Ayush\Assessment 11\TripSphere\frontend
+npm error workspace @tripsphere/frontend
+npm error location D:\Ayush\Assessment 11\TripSphere\frontend
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c tsc --noEmit

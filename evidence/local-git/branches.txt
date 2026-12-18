@@ -1,0 +1,6 @@
+  develop                      a0026ac merge: review browser booking journey
+  feature/booking-state        c659787 feat: enforce booking lifecycle and staff permissions
+  feature/inventory-management f5f34f3 docs: require concurrent inventory evidence in review
+  feature/payment-integration  82c61f5 merge: combine inventory and payment review requirements
+  feature/travel-interface     771882c feat: connect traveler and staff interfaces
+* main                         cf1cd75 docs: stage reproducible assessment artifacts

@@ -1,0 +1,65 @@
+
+> test
+> vitest run
+
+
+ RUN  v4.1.12 D:/Ayush/Assessment 11/TripSphere/backend
+
+{"level":30,"time":1796463023465,"pid":13968,"hostname":"Anuj","requestId":"38388a02-6f7e-4164-b805-3651c47c0b52","method":"POST","status":200,"durationMs":311}
+{"level":30,"time":1796463023469,"pid":13968,"hostname":"Anuj","requestId":"445dc9bc-a7d0-4710-9c21-b15082ec88a2","method":"POST","status":200,"durationMs":342}
+{"level":30,"time":1796463023469,"pid":13968,"hostname":"Anuj","requestId":"589b3b0c-eeaf-449d-ae91-e899647a04f0","method":"POST","status":200,"durationMs":319}
+{"level":30,"time":1796463023469,"pid":13968,"hostname":"Anuj","requestId":"e9288e7f-9a53-4508-959c-1ab2c4ca5afb","method":"POST","status":200,"durationMs":318}
+{"level":30,"time":1796463023470,"pid":13968,"hostname":"Anuj","requestId":"c315506e-9e1f-431e-b2c9-05093284645f","method":"POST","status":200,"durationMs":317}
+{"level":30,"time":1796463023670,"pid":13968,"hostname":"Anuj","requestId":"e89da2dc-2a5b-403c-88c5-507f4bcae1ae","method":"POST","status":201,"durationMs":118}
+{"level":30,"time":1796463023676,"pid":13968,"hostname":"Anuj","requestId":"d1c848be-2cff-449f-aadb-0c9f87592852","method":"POST","status":409,"durationMs":123}
+{"level":30,"time":1796463023685,"pid":13968,"hostname":"Anuj","requestId":"d88f51bc-a671-49ce-a715-3e58e1f66054","method":"POST","status":201,"durationMs":5}
+{"level":30,"time":1796463023700,"pid":13968,"hostname":"Anuj","requestId":"6addef58-3e7f-4f36-9b5b-31a34c2b2bb7","method":"POST","status":409,"durationMs":13}
+{"level":30,"time":1796463023727,"pid":13968,"hostname":"Anuj","requestId":"0529b7da-58dd-4f3c-bef3-20e56b4e8c6a","method":"POST","status":201,"durationMs":25}
+{"level":30,"time":1796463023732,"pid":13968,"hostname":"Anuj","requestId":"43524a6d-f4f6-4c0a-ab53-8eb2860c9148","method":"POST","status":422,"durationMs":3}
+{"level":30,"time":1796463023741,"pid":13968,"hostname":"Anuj","requestId":"59786482-90f8-404e-9dac-a6b04762587b","method":"GET","status":404,"durationMs":7}
+{"level":30,"time":1796463023746,"pid":13968,"hostname":"Anuj","requestId":"ee60d79c-7372-4b24-a3b5-1c458a5cba28","method":"GET","status":404,"durationMs":3}
+{"level":30,"time":1796463023751,"pid":13968,"hostname":"Anuj","requestId":"e20feb43-b361-46b6-83b9-ae49a50d2f6f","method":"GET","status":200,"durationMs":3}
+{"level":30,"time":1796463023756,"pid":13968,"hostname":"Anuj","requestId":"7e9b1536-8c18-43b1-9243-178644ede3af","method":"GET","status":200,"durationMs":3}
+{"level":30,"time":1796463023761,"pid":13968,"hostname":"Anuj","requestId":"5041703a-6525-40dc-926d-1f47cb27c9a3","method":"POST","status":404,"durationMs":4}
+{"level":30,"time":1796463023764,"pid":13968,"hostname":"Anuj","requestId":"f8e7ef11-d514-4581-a2be-077a4bd819ae","method":"POST","status":403,"durationMs":2}
+{"level":30,"time":1796463023768,"pid":13968,"hostname":"Anuj","requestId":"2881def2-1564-47ff-ba10-1bd7b35893b0","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463023799,"pid":13968,"hostname":"Anuj","requestId":"137e16b2-a081-4701-8ab4-8057844c748b","method":"POST","status":200,"durationMs":29}
+{"level":30,"time":1796463023834,"pid":13968,"hostname":"Anuj","requestId":"9e4d7564-a9b4-4e8f-bfcd-ac1ea4decfd2","method":"POST","status":200,"durationMs":32}
+{"level":30,"time":1796463023841,"pid":13968,"hostname":"Anuj","requestId":"3caf43e5-a3f6-4e86-b6d4-9392e6406b0b","method":"POST","status":200,"durationMs":5}
+{"level":30,"time":1796463023847,"pid":13968,"hostname":"Anuj","requestId":"e6c22cb9-948f-4735-a1b0-764242a3c2bd","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463023872,"pid":13968,"hostname":"Anuj","requestId":"e3659968-0564-46a4-b902-b9ca4f9163f0","method":"POST","status":201,"durationMs":23}
+{"level":30,"time":1796463023902,"pid":13968,"hostname":"Anuj","requestId":"68a70108-fc11-498d-99fe-321a1b46948c","method":"POST","status":201,"durationMs":26}
+{"level":30,"time":1796463023907,"pid":13968,"hostname":"Anuj","requestId":"3ef3a84e-6015-4bc4-8329-235a111ee71d","method":"GET","status":200,"durationMs":3}
+{"level":50,"time":1796463023916,"pid":13968,"hostname":"Anuj","requestId":"be8ed15d-c083-4593-a942-6e7834bd1bf0","status":504}
+{"level":30,"time":1796463023916,"pid":13968,"hostname":"Anuj","requestId":"be8ed15d-c083-4593-a942-6e7834bd1bf0","method":"POST","status":504,"durationMs":7}
+{"level":50,"time":1796463023932,"pid":13968,"hostname":"Anuj","requestId":"077e929f-847c-4d7b-b998-ce8ca4d56832","status":502}
+{"level":30,"time":1796463023932,"pid":13968,"hostname":"Anuj","requestId":"077e929f-847c-4d7b-b998-ce8ca4d56832","method":"POST","status":502,"durationMs":14}
+{"level":30,"time":1796463023936,"pid":13968,"hostname":"Anuj","requestId":"9a3938ad-d67a-443d-98bf-6d6c460f4f5a","method":"POST","status":401,"durationMs":1}
+{"level":30,"time":1796463023940,"pid":13968,"hostname":"Anuj","requestId":"fbc947c7-385b-4150-a3ad-12b7efcd8132","method":"POST","status":409,"durationMs":3}
+{"level":30,"time":1796463023957,"pid":13968,"hostname":"Anuj","requestId":"38390f8b-7f7a-422e-8201-ea86ab14c4ed","method":"POST","status":200,"durationMs":15}
+{"level":30,"time":1796463023963,"pid":13968,"hostname":"Anuj","requestId":"6799e2f8-39dc-468d-aace-a60e0db0fa17","method":"POST","status":409,"durationMs":4}
+{"level":30,"time":1796463023995,"pid":13968,"hostname":"Anuj","requestId":"0298835f-9af8-4ac0-b473-a2f795571b54","method":"POST","status":201,"durationMs":29}
+{"level":30,"time":1796463024022,"pid":13968,"hostname":"Anuj","requestId":"c047e80a-c3e8-49d8-aecd-d3c5c4f1398b","method":"POST","status":200,"durationMs":24}
+{"level":30,"time":1796463024026,"pid":13968,"hostname":"Anuj","requestId":"1d05f128-b579-41c3-9f72-34e74c5ec63e","method":"GET","status":422,"durationMs":1}
+{"level":30,"time":1796463024040,"pid":13968,"hostname":"Anuj","requestId":"4d2fc596-ec0b-4b60-830a-f5fcaee61791","method":"GET","status":200,"durationMs":13}
+{"level":30,"time":1796463024061,"pid":13968,"hostname":"Anuj","requestId":"058f22f9-1aa6-4d80-bbd2-acd1638b9a75","method":"GET","status":200,"durationMs":19}
+{"level":30,"time":1796463024064,"pid":13968,"hostname":"Anuj","requestId":"33f6e184-d3cf-4149-af05-2414646ae939","method":"GET","status":200,"durationMs":0}
+{"level":30,"time":1796463024067,"pid":13968,"hostname":"Anuj","requestId":"effe919e-f92c-4473-8a5b-22e0456ffd64","method":"GET","status":200,"durationMs":1}
+{"level":30,"time":1796463024069,"pid":13968,"hostname":"Anuj","requestId":"2ef1fa36-d65e-4821-bd7b-2b14e70b756a","method":"GET","status":401,"durationMs":0}
+{"level":30,"time":1796463024082,"pid":13968,"hostname":"Anuj","requestId":"966717b0-f17c-445b-add8-eaf4569633c7","method":"POST","status":201,"durationMs":12}
+{"level":30,"time":1796463024093,"pid":13968,"hostname":"Anuj","requestId":"3eafe55d-5ed1-4bd6-8273-0beb9836e97a","method":"GET","status":200,"durationMs":9}
+{"level":30,"time":1796463024099,"pid":13968,"hostname":"Anuj","requestId":"ef86e985-b9d4-487f-a5f9-5cda1c32443a","method":"GET","status":403,"durationMs":1}
+{"level":30,"time":1796463024102,"pid":13968,"hostname":"Anuj","requestId":"6bf8e98d-3751-4db4-bdfe-bf96fcb72b87","method":"GET","status":403,"durationMs":1}
+{"level":30,"time":1796463024105,"pid":13968,"hostname":"Anuj","requestId":"5b0cb4f2-20c8-41d6-8220-08d023e2943d","method":"GET","status":403,"durationMs":1}
+{"level":30,"time":1796463024108,"pid":13968,"hostname":"Anuj","requestId":"4db7fca7-a463-4dd0-8fd9-a367da0f7be7","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463024141,"pid":13968,"hostname":"Anuj","requestId":"93f2962f-d3a7-4ece-9ece-10ce36bea6cd","method":"POST","status":200,"durationMs":31}
+{"level":30,"time":1796463024150,"pid":13968,"hostname":"Anuj","requestId":"641a8780-62c0-4b68-928d-a8c25fbbbd70","method":"POST","status":200,"durationMs":7}
+{"level":30,"time":1796463024154,"pid":13968,"hostname":"Anuj","requestId":"90a309be-5a90-4773-8ae0-1a9e078e72ae","method":"GET","status":401,"durationMs":1}
+{"level":30,"time":1796463024159,"pid":13968,"hostname":"Anuj","requestId":"fa1b119e-6562-4116-9b05-bcee070e99bd","method":"POST","status":200,"durationMs":3}
+{"level":30,"time":1796463024162,"pid":13968,"hostname":"Anuj","requestId":"4fc2003d-02d8-47c7-aaa4-a6cda6ed51ba","method":"GET","status":401,"durationMs":1}
+
+ Test Files  1 passed (1)
+      Tests  6 passed (6)
+   Start at  15:00:22
+   Duration  1.91s (transform 107ms, setup 0ms, import 651ms, tests 1.11s, environment 0ms)
+

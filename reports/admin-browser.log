@@ -1,0 +1,11 @@
+
+Running 2 tests using 1 worker
+
+(node:30564) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › tests\e2e\travel.spec.ts:60:1 › opens support and administration views and live Swagger (3.2s)
+(node:25808) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [mobile] › tests\e2e\travel.spec.ts:60:1 › opens support and administration views and live Swagger (2.7s)
+
+  2 passed (8.2s)

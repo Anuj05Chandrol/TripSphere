@@ -1,0 +1,269 @@
+No broken requirements found.
+tripsphere@ D:\Ayush\Assessment 11\TripSphere
+├── @playwright/test@1.65.2
+├─┬ @tripsphere/backend@ -> .\backend
+│ ├── @types/express@5.0.6
+│ ├── @types/jsonwebtoken@9.0.10
+│ ├── @types/node@24.19.4
+│ ├── @types/pg@8.23.1
+│ ├── @types/supertest@6.0.3
+│ ├── @types/swagger-ui-express@4.1.8
+│ ├── bullmq@5.81.6
+│ ├── express-rate-limit@8.7.5
+│ ├── express@5.3.0
+│ ├── helmet@8.3.0
+│ ├── jsonwebtoken@9.0.3
+│ ├── pg@8.23.1
+│ ├── pino@10.4.0
+│ ├── supertest@7.3.2
+│ ├── swagger-ui-express@5.0.1
+│ ├── tsx@4.23.15
+│ └── zod@4.6.7
+├─┬ @tripsphere/frontend@ -> .\frontend
+│ ├── @hookform/resolvers@5.9.2
+│ ├── @tailwindcss/postcss@4.3.5
+│ ├── @tanstack/react-query@5.108.4
+│ ├── @testing-library/react@16.3.3
+│ ├── @types/node@24.19.4 deduped
+│ ├── @types/react-dom@19.3.0
+│ ├── @types/react@19.3.3
+│ ├── jsdom@28.1.0
+│ ├── lucide-react@0.575.0
+│ ├── next@16.5.0
+│ ├── react-dom@19.3.1
+│ ├── react-hook-form@7.92.0
+│ ├── react@19.3.1
+│ ├── recharts@3.11.3
+│ ├── tailwindcss@4.3.5
+│ └── zod@4.6.7 deduped
+├── typescript@5.9.3
+└── vitest@4.1.12
+
+All checks passed!
+
+> test
+> vitest run -t Application contracts
+
+
+ RUN  v4.1.12 D:/Ayush/Assessment 11/TripSphere/backend
+
+{"level":30,"time":1796463337620,"requestId":"69e25a3d-7f11-4838-9013-9099e7328223","method":"POST","status":200,"durationMs":218}
+{"level":30,"time":1796463337624,"requestId":"8e3605a0-3db9-4277-b3d2-0e7ee95f8cc4","method":"POST","status":200,"durationMs":225}
+{"level":30,"time":1796463337625,"requestId":"cffca543-18e6-49fa-803b-f8690fc2111e","method":"POST","status":200,"durationMs":242}
+{"level":30,"time":1796463337625,"requestId":"a52267f8-eb49-449e-ade5-3151ef41edeb","method":"POST","status":200,"durationMs":227}
+{"level":30,"time":1796463337626,"requestId":"5366fc2b-3ff2-48f7-bd3a-f7390f2aa35d","method":"POST","status":200,"durationMs":226}
+{"level":30,"time":1796463337665,"requestId":"b8c039cf-68e6-4ce3-8357-fef5c194c3dd","method":"GET","status":422,"durationMs":2}
+{"level":30,"time":1796463337693,"requestId":"8bc875ee-efa1-4a97-96b9-4df9b84b5892","method":"GET","status":200,"durationMs":26}
+{"level":30,"time":1796463337709,"requestId":"2ef59f32-2a9d-4dfb-90ca-3ac5b89a7551","method":"GET","status":200,"durationMs":13}
+{"level":30,"time":1796463337712,"requestId":"9cad70fa-5eaf-4ccc-a23c-385b231acd39","method":"GET","status":200,"durationMs":1}
+{"level":30,"time":1796463337717,"requestId":"f0eab416-0c10-4612-9a68-b2f210f12022","method":"GET","status":200,"durationMs":1}
+{"level":30,"time":1796463337720,"requestId":"0d7800c4-01df-4d25-8496-14b87cb7b640","method":"GET","status":401,"durationMs":1}
+{"level":30,"time":1796463337734,"requestId":"175420b8-0419-4481-b62a-89ddb43eddad","method":"POST","status":201,"durationMs":12}
+{"level":30,"time":1796463337745,"requestId":"4d18437f-2d72-4710-9ed9-cf84f01a7195","method":"GET","status":200,"durationMs":9}
+{"level":30,"time":1796463337751,"requestId":"fa413fcd-4b48-4932-bdf9-0d25b6e786a7","method":"GET","status":403,"durationMs":2}
+{"level":30,"time":1796463337755,"requestId":"a464563b-868b-4454-bfd2-94f9f61c5b43","method":"GET","status":403,"durationMs":1}
+{"level":30,"time":1796463337758,"requestId":"c46469d8-bf52-4d99-a506-3ce6eb26dd9d","method":"GET","status":403,"durationMs":1}
+{"level":30,"time":1796463337762,"requestId":"8f95986e-ee19-4f43-a2e9-ee76d98a7910","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463337798,"requestId":"5ad15d41-c636-47a1-903f-4f4b2cf237ea","method":"POST","status":200,"durationMs":34}
+{"level":30,"time":1796463337807,"requestId":"ae1f11ea-19ce-4efa-ae6b-3969c4211994","method":"POST","status":200,"durationMs":6}
+{"level":30,"time":1796463337811,"requestId":"5c346734-ae1e-49b9-9056-909e7c0308b5","method":"GET","status":401,"durationMs":2}
+{"level":30,"time":1796463337815,"requestId":"fd491c16-2e18-4e4a-97d0-e6b7e812ec66","method":"POST","status":200,"durationMs":2}
+{"level":30,"time":1796463337819,"requestId":"07a5e820-9e9d-4291-80f8-aa8158b7268d","method":"GET","status":401,"durationMs":2}
+{"level":30,"time":1796463337838,"requestId":"58d92383-d690-4bc2-bfa1-28d5d808a2de","method":"POST","status":404,"durationMs":5}
+{"level":30,"time":1796463337860,"requestId":"a6906ad7-44a8-451d-b3a6-e8ef164e37ad","method":"POST","status":200,"durationMs":20}
+{"level":30,"time":1796463338010,"requestId":"3b16ab08-e6e0-4416-91af-54acd677dda4","method":"POST","status":503,"durationMs":148}
+{"level":30,"time":1796463338439,"requestId":"a449d444-39ba-4c4d-b8c5-2d449499b914","method":"POST","status":503,"durationMs":426}
+{"level":30,"time":1796463338466,"requestId":"e59ab820-9922-4edd-be90-07da825ee1ee","method":"POST","status":200,"durationMs":25}
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 3 skipped (7)
+   Start at  15:05:36
+   Duration  1.87s (transform 105ms, setup 0ms, import 539ms, tests 1.17s, environment 0ms)
+
+============================= test session starts =============================
+platform win32 -- Python 3.11.0, pytest-8.4.1, pluggy-1.7.0
+rootdir: D:\Ayush\Assessment 11\TripSphere
+plugins: anyio-4.16.0
+collected 10 items
+
+python-services\tests\test_services.py ..........                        [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:51
+  D:\Ayush\Assessment 11\TripSphere\.venv\Lib\site-packages\starlette\testclient.py:51: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+-- generated xml file: D:\Ayush\Assessment 11\TripSphere\reports\python.xml ---
+======================== 10 passed, 1 warning in 0.51s ========================
+
+ RUN  v4.1.12 D:/Ayush/Assessment 11/TripSphere
+
+ ✓ frontend/tests/form.test.tsx (1 test) 127ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  15:05:39
+   Duration  1.72s (transform 36ms, setup 0ms, import 294ms, tests 127ms, environment 1.14s)
+
+JUNIT report written to D:/Ayush/Assessment 11/TripSphere/reports/frontend.xml
+
+> test
+> vitest run --reporter=default --reporter=junit --outputFile.junit=../reports/backend.xml
+
+
+ RUN  v4.1.12 D:/Ayush/Assessment 11/TripSphere/backend
+
+{"level":30,"time":1796463343432,"requestId":"bae7e21e-16b7-489b-9111-182fbe4a1355","method":"POST","status":200,"durationMs":292}
+{"level":30,"time":1796463343439,"requestId":"5dec6fc6-d7ef-455b-9211-2178f2ad92f8","method":"POST","status":200,"durationMs":282}
+{"level":30,"time":1796463343440,"requestId":"3cedd6a7-210a-44fc-ad8a-06fb32a580ba","method":"POST","status":200,"durationMs":283}
+{"level":30,"time":1796463343441,"requestId":"0e411408-7619-496a-b070-4d98ba23bdd7","method":"POST","status":200,"durationMs":285}
+{"level":30,"time":1796463343441,"requestId":"b015a1f9-ec0e-4cc8-bfe7-7f51aa3df8bd","method":"POST","status":200,"durationMs":287}
+{"level":30,"time":1796463343549,"requestId":"1bb252a5-3cce-4e55-89b0-8d726c1ffee4","method":"POST","status":201,"durationMs":73}
+{"level":30,"time":1796463343557,"requestId":"17ff58b8-9211-4275-8fd9-69e8397f5d14","method":"POST","status":409,"durationMs":79}
+{"level":30,"time":1796463343566,"requestId":"88a76a07-75fb-4d2b-8a31-7974511ffd67","method":"POST","status":201,"durationMs":5}
+{"level":30,"time":1796463343573,"requestId":"4884118f-329e-43b7-8aae-aedfb60de286","method":"POST","status":409,"durationMs":5}
+{"level":30,"time":1796463343624,"requestId":"6a1050af-6301-4bed-9ad4-a080dc6ae404","method":"POST","status":201,"durationMs":49}
+{"level":30,"time":1796463343629,"requestId":"d8ac089f-0ea3-4a0c-ad8a-e25312dc91e9","method":"POST","status":422,"durationMs":3}
+{"level":30,"time":1796463343641,"requestId":"bf8cdd18-ca94-4a6a-ab2f-92e4dc13755a","method":"GET","status":404,"durationMs":10}
+{"level":30,"time":1796463343648,"requestId":"cc3c19a5-58e9-4ce8-9c00-4e3f5982f1a9","method":"GET","status":404,"durationMs":4}
+{"level":30,"time":1796463343653,"requestId":"42913a17-da7a-44d9-8aa1-76db54090522","method":"GET","status":200,"durationMs":3}
+{"level":30,"time":1796463343658,"requestId":"3d5281b7-db42-4c40-bdde-05d9b5d79eab","method":"GET","status":200,"durationMs":3}
+{"level":30,"time":1796463343667,"requestId":"bfabc02f-5cd4-4bca-886a-6cf40bc4ab6a","method":"POST","status":404,"durationMs":7}
+{"level":30,"time":1796463343671,"requestId":"0c22f7ae-3c57-4009-8ee0-7e91a62b8644","method":"POST","status":403,"durationMs":2}
+{"level":30,"time":1796463343675,"requestId":"c83b5511-b074-46f6-ad5b-0b00cd163fef","method":"GET","status":200,"durationMs":3}
+{"level":30,"time":1796463343707,"requestId":"3de6a871-ae16-442a-a007-06ae1ce79108","method":"POST","status":200,"durationMs":29}
+{"level":50,"time":1796463343716,"requestId":"033b7ab9-edcb-445c-8d30-7aec2c190fbc","status":503}
+{"level":30,"time":1796463343716,"requestId":"033b7ab9-edcb-445c-8d30-7aec2c190fbc","method":"POST","status":503,"durationMs":5}
+{"level":30,"time":1796463343721,"requestId":"b8bdd602-de8b-4287-a118-c534559f8799","method":"GET","status":200,"durationMs":3}
+{"level":30,"time":1796463343725,"requestId":"5524853f-40e3-44f9-b288-5515da8a0e1b","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463343746,"requestId":"913d591f-c3f9-4c51-8281-05815c05e334","method":"POST","status":200,"durationMs":19}
+{"level":30,"time":1796463343753,"requestId":"062d8684-4908-439c-a555-b99813bd5a3e","method":"POST","status":200,"durationMs":5}
+{"level":30,"time":1796463343759,"requestId":"ed27e3e8-2f13-45aa-b9ea-bdc4f3b747dc","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463343778,"requestId":"1951cb66-9aac-440a-96be-ee0a6c437d49","method":"POST","status":201,"durationMs":16}
+{"level":30,"time":1796463343799,"requestId":"4be852aa-4e3d-422c-8ea5-3bcacadb5a30","method":"POST","status":201,"durationMs":18}
+{"level":30,"time":1796463343805,"requestId":"b6826789-136b-471f-9fde-35278a274ad6","method":"GET","status":200,"durationMs":4}
+{"level":50,"time":1796463343816,"requestId":"2dc57ade-b322-4cc1-957d-bd8393af64bd","status":504}
+{"level":30,"time":1796463343816,"requestId":"2dc57ade-b322-4cc1-957d-bd8393af64bd","method":"POST","status":504,"durationMs":8}
+{"level":50,"time":1796463343823,"requestId":"8a01c5fb-adf8-4200-a886-b66dfb82ee54","status":502}
+{"level":30,"time":1796463343823,"requestId":"8a01c5fb-adf8-4200-a886-b66dfb82ee54","method":"POST","status":502,"durationMs":6}
+{"level":30,"time":1796463343827,"requestId":"b360012c-2358-495c-9430-be8f9b02cb1b","method":"POST","status":401,"durationMs":1}
+{"level":30,"time":1796463343834,"requestId":"47cef8f2-b85f-4e0e-8eb6-15f0c1c06a34","method":"POST","status":409,"durationMs":5}
+{"level":30,"time":1796463343860,"requestId":"06cc68c8-e6ba-4100-bafe-798474402342","method":"POST","status":200,"durationMs":24}
+{"level":30,"time":1796463343867,"requestId":"beed0da7-24d9-4fc0-8399-f415a2c5cfd9","method":"POST","status":409,"durationMs":5}
+{"level":30,"time":1796463343893,"requestId":"8a75c019-a10d-4364-80da-d12773d2abe3","method":"POST","status":201,"durationMs":21}
+{"level":30,"time":1796463343909,"requestId":"b08e7d1f-9fb9-476b-8d8a-abc053cab440","method":"POST","status":200,"durationMs":12}
+{"level":30,"time":1796463343912,"requestId":"a8c92e38-9e03-46e6-9bbf-0139e19d24aa","method":"GET","status":422,"durationMs":1}
+{"level":30,"time":1796463343921,"requestId":"11554b38-79de-4d0b-ae9f-8ab30f436ec5","method":"GET","status":200,"durationMs":7}
+{"level":30,"time":1796463343940,"requestId":"b3c95dda-f0a8-4357-8d39-f2953bc26dc9","method":"GET","status":200,"durationMs":17}
+{"level":30,"time":1796463343943,"requestId":"aa43b5f0-3e19-4a6d-8450-79d8502c7808","method":"GET","status":200,"durationMs":0}
+{"level":30,"time":1796463343946,"requestId":"5914bd49-2bc7-419f-a314-1bc5843944e8","method":"GET","status":200,"durationMs":1}
+{"level":30,"time":1796463343948,"requestId":"3dd531cb-da3a-47c7-b972-edf64b67fe34","method":"GET","status":401,"durationMs":0}
+{"level":30,"time":1796463343960,"requestId":"1c60e0c7-db57-46c6-bff0-a92d978b76a5","method":"POST","status":201,"durationMs":10}
+{"level":30,"time":1796463343965,"requestId":"4ad3e34c-f02a-436d-a553-24f2852b6d14","method":"GET","status":200,"durationMs":4}
+{"level":30,"time":1796463343974,"requestId":"64edca48-6aa6-406a-a4f4-98bf5fa25adf","method":"GET","status":403,"durationMs":2}
+{"level":30,"time":1796463343978,"requestId":"fade3923-e9da-44de-bc9f-1998b63fe890","method":"GET","status":403,"durationMs":2}
+{"level":30,"time":1796463343981,"requestId":"6ef29cfd-47bf-4fb8-af9d-0878c4a43db7","method":"GET","status":403,"durationMs":1}
+{"level":30,"time":1796463343985,"requestId":"5d145dc3-f0bf-44e7-bd8d-efa3f6ce9d0e","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796463344028,"requestId":"ad24114b-71cc-4211-87ed-e1e5080909ce","method":"POST","status":200,"durationMs":40}
+{"level":30,"time":1796463344040,"requestId":"e435c2f3-26ed-436d-9730-0c904f6ea2f6","method":"POST","status":200,"durationMs":9}
+{"level":30,"time":1796463344044,"requestId":"18eeca4a-e8a9-47c4-b46f-32012df477de","method":"GET","status":401,"durationMs":2}
+{"level":30,"time":1796463344049,"requestId":"8b203028-ee9d-4786-9477-771f7f7a4ead","method":"POST","status":200,"durationMs":3}
+{"level":30,"time":1796463344053,"requestId":"5faac4ee-9534-4f04-845b-6b36f96a99e9","method":"GET","status":401,"durationMs":1}
+{"level":30,"time":1796463344059,"requestId":"7cc747ce-451b-4455-aea8-8b4f499a4469","method":"POST","status":404,"durationMs":3}
+{"level":30,"time":1796463344074,"requestId":"01dc74ca-4302-480e-8ede-422e04fdba1f","method":"POST","status":200,"durationMs":13}
+{"level":30,"time":1796463344214,"requestId":"a1250dc2-1a30-46d8-bddb-d091a7b6dc5b","method":"POST","status":503,"durationMs":138}
+{"level":30,"time":1796463344637,"requestId":"1d78baae-5117-479e-945a-a7016bd685df","method":"POST","status":503,"durationMs":421}
+{"level":30,"time":1796463344666,"requestId":"f6505ff2-60ae-473c-b33c-b214da1d5bdf","method":"POST","status":200,"durationMs":25}
+ ✓ tests/booking.test.ts (7 tests) 1572ms
+     ✓ reconciles local supplier responses and recovers from provider failures  613ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  15:05:42
+   Duration  2.26s (transform 83ms, setup 0ms, import 530ms, tests 1.57s, environment 0ms)
+
+JUNIT report written to D:/Ayush/Assessment 11/TripSphere/reports/backend.xml
+
+Running 8 tests using 1 worker
+
+
+(node:22816) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[1/8] [desktop] › tests\e2e\travel.spec.ts:10:1 › searches the catalog and opens a property
+[2/8] [desktop] › tests\e2e\travel.spec.ts:28:1 › signs in as property manager and loads workspace
+[3/8] [desktop] › tests\e2e\travel.spec.ts:36:1 › traveler holds a room, pays, and receives a cancellation refund
+[4/8] [desktop] › tests\e2e\travel.spec.ts:60:1 › opens support and administration views and live Swagger
+  1) [desktop] › tests\e2e\travel.spec.ts:60:1 › opens support and administration views and live Swagger 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('link', { name: 'Sign in' })
+    Expected: visible
+    Error: strict mode violation: getByRole('link', { name: 'Sign in' }) resolved to 2 elements:
+        1) <a href="/login" class="button small">…</a> aka getByRole('banner').getByRole('link', { name: 'Sign in' })
+        2) <a href="/login" class="button">Sign in</a> aka locator('#main').getByRole('link', { name: 'Sign in' })
+
+    Call log:
+      - Expect "toBeVisible" getByRole('link', { name: 'Sign in' }) with timeout 5000ms
+      - waiting for getByRole('link', { name: 'Sign in' })
+
+
+      65 |   await page.screenshot({path:`evidence/assessment-04/screenshots/support-${info.project.name}.png`,fullPage:true});
+      66 |   await page.getByRole("button",{name:"Sign out"}).click();
+    > 67 |   await expect(page.getByRole("link",{name:"Sign in"})).toBeVisible();
+         |                                                         ^
+      68 |   await signIn(page,"admin");
+      69 |   await expect(page.getByRole("heading",{name:"Platform administration"})).toBeVisible();
+      70 |   await expect(page.getByText(/API and search readiness/)).toBeVisible();
+        at D:\Ayush\Assessment 11\TripSphere\tests\e2e\travel.spec.ts:67:57
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\travel-opens-support-and-a-41181-tion-views-and-live-Swagger-desktop\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\travel-opens-support-and-a-41181-tion-views-and-live-Swagger-desktop\error-context.md
+
+
+
+(node:22380) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[5/8] [mobile] › tests\e2e\travel.spec.ts:10:1 › searches the catalog and opens a property
+[6/8] [mobile] › tests\e2e\travel.spec.ts:28:1 › signs in as property manager and loads workspace
+[7/8] [mobile] › tests\e2e\travel.spec.ts:36:1 › traveler holds a room, pays, and receives a cancellation refund
+[8/8] [mobile] › tests\e2e\travel.spec.ts:60:1 › opens support and administration views and live Swagger
+  2) [mobile] › tests\e2e\travel.spec.ts:60:1 › opens support and administration views and live Swagger 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('link', { name: 'Sign in' })
+    Expected: visible
+    Error: strict mode violation: getByRole('link', { name: 'Sign in' }) resolved to 2 elements:
+        1) <a href="/login" class="button small">…</a> aka getByRole('banner').getByRole('link', { name: 'Sign in' })
+        2) <a href="/login" class="button">Sign in</a> aka locator('#main').getByRole('link', { name: 'Sign in' })
+
+    Call log:
+      - Expect "toBeVisible" getByRole('link', { name: 'Sign in' }) with timeout 5000ms
+      - waiting for getByRole('link', { name: 'Sign in' })
+
+
+      65 |   await page.screenshot({path:`evidence/assessment-04/screenshots/support-${info.project.name}.png`,fullPage:true});
+      66 |   await page.getByRole("button",{name:"Sign out"}).click();
+    > 67 |   await expect(page.getByRole("link",{name:"Sign in"})).toBeVisible();
+         |                                                         ^
+      68 |   await signIn(page,"admin");
+      69 |   await expect(page.getByRole("heading",{name:"Platform administration"})).toBeVisible();
+      70 |   await expect(page.getByText(/API and search readiness/)).toBeVisible();
+        at D:\Ayush\Assessment 11\TripSphere\tests\e2e\travel.spec.ts:67:57
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\travel-opens-support-and-a-41181-tion-views-and-live-Swagger-mobile\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\travel-opens-support-and-a-41181-tion-views-and-live-Swagger-mobile\error-context.md
+
+
+  2 failed
+    [desktop] › tests\e2e\travel.spec.ts:60:1 › opens support and administration views and live Swagger 
+    [mobile] › tests\e2e\travel.spec.ts:60:1 › opens support and administration views and live Swagger 
+  6 passed (19.5s)

@@ -1,0 +1,8 @@
+db
+migrate
+search
+api
+frontend
+proxy
+redis
+worker

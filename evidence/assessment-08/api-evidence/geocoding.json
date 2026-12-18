@@ -1,0 +1,77 @@
+{
+  "capturedAt": "2026-12-05T09:48:49.169388+00:00",
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:4100/api/v1/destinations",
+    "payload": null
+  },
+  "status": 200,
+  "expected": 200,
+  "response": [
+    {
+      "id": 5,
+      "name": "Cape Town",
+      "country": "South Africa",
+      "latitude": -33.9249,
+      "longitude": 18.4241,
+      "property_count": 2
+    },
+    {
+      "id": 4,
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "latitude": 55.6761,
+      "longitude": 12.5683,
+      "property_count": 3
+    },
+    {
+      "id": 2,
+      "name": "Kyoto",
+      "country": "Japan",
+      "latitude": 35.0116,
+      "longitude": 135.7681,
+      "property_count": 3
+    },
+    {
+      "id": 1,
+      "name": "Lisbon",
+      "country": "Portugal",
+      "latitude": 38.7223,
+      "longitude": -9.1393,
+      "property_count": 3
+    },
+    {
+      "id": 7,
+      "name": "Marrakesh",
+      "country": "Morocco",
+      "latitude": 31.6295,
+      "longitude": -7.9811,
+      "property_count": 2
+    },
+    {
+      "id": 6,
+      "name": "Reykjavik",
+      "country": "Iceland",
+      "latitude": 64.1466,
+      "longitude": -21.9426,
+      "property_count": 2
+    },
+    {
+      "id": 3,
+      "name": "Ubud",
+      "country": "Indonesia",
+      "latitude": -8.5069,
+      "longitude": 115.2625,
+      "property_count": 3
+    },
+    {
+      "id": 8,
+      "name": "Vancouver",
+      "country": "Canada",
+      "latitude": 49.2827,
+      "longitude": -123.1207,
+      "property_count": 2
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,6 @@
+{
+ "name":"@tripsphere/backend","private":true,"type":"module",
+ "scripts":{"dev":"tsx src/server.ts","worker":"tsx src/worker.ts","typecheck":"tsc --noEmit","test":"vitest run"},
+ "dependencies":{"bullmq":"^5.70.0","express":"^5.2.1","express-rate-limit":"^8.2.1","helmet":"^8.1.0","jsonwebtoken":"^9.0.3","pg":"^8.18.0","pino":"^10.0.0","swagger-ui-express":"^5.0.1","tsx":"^4.21.0","zod":"^4.3.6"},
+ "devDependencies":{"@types/express":"^5.0.6","@types/jsonwebtoken":"^9.0.10","@types/node":"^24.0.0","@types/pg":"^8.15.6","@types/supertest":"^6.0.3","@types/swagger-ui-express":"^4.1.8","supertest":"^7.2.2"}
+}

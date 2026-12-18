@@ -1,0 +1,109 @@
+{
+  "run": "306448a8-252a-4c9f-8a13-cf4518ede0d6",
+  "start": "2027-01-09",
+  "end": "2027-01-11",
+  "race": [
+    {
+      "status": 201,
+      "body": {
+        "id": "b0974950-771c-433c-8ac3-4ccb8a64c076",
+        "state": "HOLD",
+        "expires_at": "2026-12-05T09:57:33.326Z",
+        "amount_cents": 24080
+      }
+    },
+    {
+      "status": 409,
+      "body": {
+        "error": "No rooms available for those dates",
+        "requestId": "0c79e75d-69ca-4ac9-8ee3-1faabc48eac7"
+      }
+    }
+  ],
+  "confirmation": {
+    "state": "CONFIRMED",
+    "eventCount": 1,
+    "refundCount": 1,
+    "inventoryBefore": [
+      {
+        "id": 294,
+        "name": "One room only",
+        "available": 0
+      }
+    ],
+    "inventoryAfter": [
+      {
+        "id": 294,
+        "name": "One room only",
+        "available": 1
+      }
+    ],
+    "cancellationRollback": "confirmed room retained during refund-service outage"
+  },
+  "failure": {
+    "expiredState": "EXPIRED",
+    "declinedState": "PAYMENT_FAILED",
+    "confirmed": 0
+  },
+  "databaseConstraint": "23P01",
+  "provider": {
+    "stale": {
+      "state": "STALE",
+      "attempt": 1,
+      "authoritative": {
+        "capacity": 1,
+        "nightlyCents": 10000
+      },
+      "provider": {
+        "observedAt": 1796460453884,
+        "rooms": 1,
+        "nightlyCents": 10000
+      }
+    },
+    "outage": {
+      "state": "UNAVAILABLE",
+      "attempt": 3,
+      "authoritative": {
+        "capacity": 1,
+        "nightlyCents": 10000
+      },
+      "provider": null,
+      "error": "Mock inventory provider unavailable"
+    },
+    "timeout": {
+      "state": "UNAVAILABLE",
+      "attempt": 3,
+      "authoritative": {
+        "capacity": 1,
+        "nightlyCents": 10000
+      },
+      "provider": null,
+      "error": "Mock inventory provider unavailable"
+    },
+    "recovered": {
+      "state": "MATCH",
+      "attempt": 1,
+      "authoritative": {
+        "capacity": 1,
+        "nightlyCents": 10000
+      },
+      "provider": {
+        "observedAt": 1796464054492,
+        "rooms": 1,
+        "nightlyCents": 10000
+      }
+    }
+  },
+  "incidentWorkflow": {
+    "initial": "OPEN",
+    "final": "RECOVERED",
+    "audit": [
+      {
+        "action": "INCIDENT_OPEN ef25b5de-690e-4c5e-9f4c-07e08326dbb4"
+      },
+      {
+        "action": "INCIDENT_RECOVERED ef25b5de-690e-4c5e-9f4c-07e08326dbb4"
+      }
+    ]
+  }
+}

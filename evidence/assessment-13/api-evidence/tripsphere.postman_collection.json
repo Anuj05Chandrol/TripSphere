@@ -1,0 +1,663 @@
+{
+  "info": {
+    "name": "TripSphere Booking API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:4100/api/v1"
+    },
+    {
+      "key": "accessToken",
+      "value": ""
+    },
+    {
+      "key": "demoPassword",
+      "value": "TripSphere-Demo-2026!"
+    },
+    {
+      "key": "propertyId",
+      "value": "1"
+    },
+    {
+      "key": "roomTypeId",
+      "value": "1"
+    },
+    {
+      "key": "physicalRoomId",
+      "value": "1"
+    },
+    {
+      "key": "bookingId",
+      "value": ""
+    },
+    {
+      "key": "userId",
+      "value": ""
+    },
+    {
+      "key": "incidentId",
+      "value": ""
+    },
+    {
+      "key": "itineraryId",
+      "value": ""
+    },
+    {
+      "key": "idempotencyKey",
+      "value": "{{$guid}}"
+    }
+  ],
+  "item": [
+    {
+      "name": "Verify and apply a signed sandbox event",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/webhooks/payment",
+        "header": []
+      }
+    },
+    {
+      "name": "Register a traveler",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/auth/register",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"postman-demo@tripsphere.test\",\n  \"name\": \"Postman Demo\",\n  \"password\": \"{{demoPassword}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Start a session",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/auth/login",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"traveler@tripsphere.test\",\n  \"password\": \"{{demoPassword}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Rotate refresh session",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/auth/refresh",
+        "header": []
+      }
+    },
+    {
+      "name": "Revoke refresh session",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/auth/logout",
+        "header": []
+      }
+    },
+    {
+      "name": "Read current user",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/profile",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Update profile",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/profile",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Check dependencies from the administration workspace",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/system",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "List destinations and synthetic coordinates",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/destinations",
+        "header": []
+      }
+    },
+    {
+      "name": "Search and rank accommodations",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/properties",
+        "header": []
+      }
+    },
+    {
+      "name": "View property and rate plans",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/properties/{{propertyId}}",
+        "header": []
+      }
+    },
+    {
+      "name": "Show available room counts per type for a stay",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/properties/{{propertyId}}/availability?start=2026-12-15&end=2026-12-17",
+        "header": []
+      }
+    },
+    {
+      "name": "Show night-by-night physical inventory",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/properties/{{propertyId}}/calendar?start=2026-12-15&days=14",
+        "header": []
+      }
+    },
+    {
+      "name": "Create a ten-minute inventory hold",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/holds",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Idempotency-Key",
+            "value": "{{idempotencyKey}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start\": \"2026-12-15\",\n  \"end\": \"2026-12-17\",\n  \"planId\": 1,\n  \"guests\": 2,\n  \"guestName\": \"Sample Traveler\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "List authorized bookings (50 per page)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/bookings",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Look up an authorized booking",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/bookings/{{bookingId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Submit a payment to the local sandbox",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/bookings/{{bookingId}}/payment",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mode\": \"success\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Cancel a booking and settle any refund",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/bookings/{{bookingId}}/cancel",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Read events for an authorized booking",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/bookings/{{bookingId}}/audit",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Read local booking notifications",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/notifications",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "List itinerary entries",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/itinerary",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Add an itinerary entry",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/itinerary",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Explore the old town\",\n  \"day\": \"2026-12-15\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Update an owned itinerary entry",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/itinerary/{{itineraryId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Visit the city museum\",\n  \"day\": \"2026-12-15\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Delete an owned itinerary entry",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/itinerary/{{itineraryId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "List assigned properties",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/manage/properties",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Create a managed property",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/manage/properties",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Update property details",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/manage/properties/{{propertyId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Create room type and numbered physical inventory",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/manage/properties/{{propertyId}}/rooms",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Review physical rooms and committed dates",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/manage/room-types/{{roomTypeId}}/inventory",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Set physical room availability",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/manage/inventory/{{physicalRoomId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Create a rate plan",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/manage/room-types/{{roomTypeId}}/rates",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Create a seasonal rate",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/manage/room-types/{{roomTypeId}}/seasonal",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Show reservation totals by managed property",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/manage/analytics",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Show FastAPI destination analytics",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/admin/destination-analytics",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "List platform users",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/admin/users",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Change a user's platform role",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/users/{{userId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "List recent background job runs",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/admin/jobs",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "List recent platform audit records",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/admin/audit",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Send a reset link to local mail capture",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/auth/forgot",
+        "header": []
+      }
+    },
+    {
+      "name": "Redeem a single-use reset token",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/auth/reset",
+        "header": []
+      }
+    },
+    {
+      "name": "Review recorded incidents",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/admin/incidents",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Record detected incident",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/admin/incidents",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Record recovery and verification",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/admin/incidents/{{incidentId}}",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Run a local supplier inventory and rate reconciliation",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/manage/reconciliation",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{accessToken}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"roomType\": 1,\n  \"mode\": \"normal\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

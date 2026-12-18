@@ -1,0 +1,33 @@
+{
+  "capturedAt": "2026-12-05T09:48:49.172841+00:00",
+  "request": {
+    "method": "POST",
+    "url": "http://127.0.0.1:8100/v1/quote",
+    "payload": {
+      "start": "2027-01-08",
+      "end": "2027-01-11",
+      "base": "-1",
+      "guests": 2,
+      "capacity": 4
+    }
+  },
+  "status": 422,
+  "expected": 422,
+  "response": {
+    "detail": [
+      {
+        "type": "greater_than_equal",
+        "loc": [
+          "body",
+          "base"
+        ],
+        "msg": "Input should be greater than or equal to 0",
+        "input": "-1",
+        "ctx": {
+          "ge": 0
+        }
+      }
+    ]
+  },
+  "passed": true
+}

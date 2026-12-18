@@ -1,0 +1,23 @@
+{
+  "capturedAt": "2026-12-05T09:48:49.130934+00:00",
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:4100/api/v1/properties/1/availability?start=2026-12-15&end=2026-12-17",
+    "payload": null
+  },
+  "status": 200,
+  "expected": 200,
+  "response": [
+    {
+      "id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "id": 2,
+      "name": "Corner suite",
+      "available": 1
+    }
+  ],
+  "passed": true
+}

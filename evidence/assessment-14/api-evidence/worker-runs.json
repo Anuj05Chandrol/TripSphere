@@ -1,0 +1,313 @@
+{
+  "capturedAt": "2026-12-05T09:48:49.235232+00:00",
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:4100/api/v1/admin/jobs",
+    "payload": null
+  },
+  "status": 200,
+  "expected": 200,
+  "response": [
+    {
+      "id": "53",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:48:45.303Z"
+    },
+    {
+      "id": "52",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:48:15.321Z"
+    },
+    {
+      "id": "51",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:47:45.381Z"
+    },
+    {
+      "id": "50",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:47:15.329Z"
+    },
+    {
+      "id": "49",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:46:45.338Z"
+    },
+    {
+      "id": "48",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:46:15.402Z"
+    },
+    {
+      "id": "47",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:45:45.339Z"
+    },
+    {
+      "id": "46",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:45:15.362Z"
+    },
+    {
+      "id": "45",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:44:45.334Z"
+    },
+    {
+      "id": "44",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:44:19.768Z"
+    },
+    {
+      "id": "43",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:43:45.406Z"
+    },
+    {
+      "id": "42",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:43:15.389Z"
+    },
+    {
+      "id": "41",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:42:45.458Z"
+    },
+    {
+      "id": "40",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:42:16.462Z"
+    },
+    {
+      "id": "39",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:41:45.320Z"
+    },
+    {
+      "id": "38",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:41:15.297Z"
+    },
+    {
+      "id": "37",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:41:00.363Z"
+    },
+    {
+      "id": "36",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:40:30.268Z"
+    },
+    {
+      "id": "35",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:40:00.248Z"
+    },
+    {
+      "id": "34",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:39:46.122Z"
+    },
+    {
+      "id": "33",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:39:16.027Z"
+    },
+    {
+      "id": "32",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:38:46.081Z"
+    },
+    {
+      "id": "31",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:38:16.060Z"
+    },
+    {
+      "id": "30",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:37:46.073Z"
+    },
+    {
+      "id": "29",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:37:16.093Z"
+    },
+    {
+      "id": "28",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:36:46.017Z"
+    },
+    {
+      "id": "27",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:36:16.024Z"
+    },
+    {
+      "id": "26",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:35:46.135Z"
+    },
+    {
+      "id": "25",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:35:16.108Z"
+    },
+    {
+      "id": "24",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:34:46.027Z"
+    },
+    {
+      "id": "23",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:34:16.047Z"
+    },
+    {
+      "id": "22",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:33:46.089Z"
+    },
+    {
+      "id": "21",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:33:16.030Z"
+    },
+    {
+      "id": "20",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:32:46.070Z"
+    },
+    {
+      "id": "19",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:32:16.084Z"
+    },
+    {
+      "id": "18",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:31:46.012Z"
+    },
+    {
+      "id": "17",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:31:16.027Z"
+    },
+    {
+      "id": "16",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:30:46.066Z"
+    },
+    {
+      "id": "15",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:30:16.018Z"
+    },
+    {
+      "id": "14",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:29:46.030Z"
+    },
+    {
+      "id": "13",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:29:16.057Z"
+    },
+    {
+      "id": "12",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:28:46.069Z"
+    },
+    {
+      "id": "11",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:28:16.072Z"
+    },
+    {
+      "id": "10",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:27:46.047Z"
+    },
+    {
+      "id": "9",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:27:16.054Z"
+    },
+    {
+      "id": "8",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:26:46.057Z"
+    },
+    {
+      "id": "7",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:26:16.041Z"
+    },
+    {
+      "id": "6",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:25:46.028Z"
+    },
+    {
+      "id": "5",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:25:16.074Z"
+    },
+    {
+      "id": "4",
+      "name": "expire-holds",
+      "changed": 0,
+      "finished_at": "2026-12-05T09:24:46.072Z"
+    }
+  ],
+  "passed": true
+}

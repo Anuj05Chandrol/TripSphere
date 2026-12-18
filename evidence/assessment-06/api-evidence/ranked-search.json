@@ -1,0 +1,77 @@
+{
+  "capturedAt": "2026-12-05T09:48:49.146537+00:00",
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:8100/v1/properties?limit=4",
+    "payload": null
+  },
+  "status": 200,
+  "expected": 200,
+  "response": [
+    {
+      "id": 1,
+      "name": "The Alfama House",
+      "description": "An intimate stay in Lisbon with thoughtful spaces for slow mornings and easy days exploring Portugal.",
+      "rating": 4.9,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Terrace"
+      ],
+      "destination": "Lisbon",
+      "country": "Portugal",
+      "nightly_cents": 12000,
+      "available_rooms": 3,
+      "score": 10.31
+    },
+    {
+      "id": 4,
+      "name": "The Garden Ryokan",
+      "description": "An intimate stay in Kyoto with thoughtful spaces for slow mornings and easy days exploring Japan.",
+      "rating": 4.9,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Terrace"
+      ],
+      "destination": "Kyoto",
+      "country": "Japan",
+      "nightly_cents": 12400,
+      "available_rooms": 3,
+      "score": 10.302
+    },
+    {
+      "id": 7,
+      "name": "The Canopy Retreat",
+      "description": "An intimate stay in Ubud with thoughtful spaces for slow mornings and easy days exploring Indonesia.",
+      "rating": 4.9,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Terrace"
+      ],
+      "destination": "Ubud",
+      "country": "Indonesia",
+      "nightly_cents": 12800,
+      "available_rooms": 3,
+      "score": 10.294
+    },
+    {
+      "id": 10,
+      "name": "Nordhavn House",
+      "description": "An intimate stay in Copenhagen with thoughtful spaces for slow mornings and easy days exploring Denmark.",
+      "rating": 4.9,
+      "amenities": [
+        "Wi-Fi",
+        "Breakfast",
+        "Terrace"
+      ],
+      "destination": "Copenhagen",
+      "country": "Denmark",
+      "nightly_cents": 13200,
+      "available_rooms": 3,
+      "score": 10.286
+    }
+  ],
+  "passed": true
+}

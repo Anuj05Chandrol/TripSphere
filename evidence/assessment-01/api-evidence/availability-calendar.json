@@ -1,0 +1,181 @@
+{
+  "capturedAt": "2026-12-05T09:48:49.138180+00:00",
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:4100/api/v1/properties/1/calendar?start=2026-12-15&days=14",
+    "payload": null
+  },
+  "status": 200,
+  "expected": 200,
+  "response": [
+    {
+      "night": "2026-12-15",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-15",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-16",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-16",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-17",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-17",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-18",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-18",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-19",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-19",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-20",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-20",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-21",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-21",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-22",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-22",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-23",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-23",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-24",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-24",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-25",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-25",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-26",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-26",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-27",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-27",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    },
+    {
+      "night": "2026-12-28",
+      "room_type_id": 1,
+      "name": "Deluxe room",
+      "available": 2
+    },
+    {
+      "night": "2026-12-28",
+      "room_type_id": 2,
+      "name": "Corner suite",
+      "available": 1
+    }
+  ],
+  "passed": true
+}

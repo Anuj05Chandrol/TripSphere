@@ -1,0 +1,1 @@
+export default function About(){return <section className="frame inner"><h1>About TripSphere</h1><p className="lead">TripSphere is a local travel booking sandbox. Its destinations, properties, rates, ratings, traveler accounts, and payment scenarios are seeded for demonstration. Listing imagery illustrates the travel experience.</p></section>;}

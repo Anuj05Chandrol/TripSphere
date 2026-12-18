@@ -1,0 +1,15 @@
+{
+  "capturedAt": "2026-12-05T09:48:49.139728+00:00",
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:4100/api/v1/admin/users",
+    "payload": null
+  },
+  "status": 401,
+  "expected": 401,
+  "response": {
+    "error": "Sign in to continue",
+    "requestId": "a90d6047-5d4b-4857-b29a-0e543ef8acbb"
+  },
+  "passed": true
+}

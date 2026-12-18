@@ -1,0 +1,118 @@
+
+> test
+> vitest run
+
+
+ RUN  v4.1.12 D:/Ayush/Assessment 11/TripSphere/backend
+
+{"level":30,"time":1796462689199,"pid":28240,"hostname":"Anuj","requestId":"ef0a1ce0-456c-4bd8-8d6f-61b288a3321f","method":"POST","status":200,"durationMs":254}
+{"level":30,"time":1796462689205,"pid":28240,"hostname":"Anuj","requestId":"e583addb-6155-437f-853e-e4b8708253dd","method":"POST","status":200,"durationMs":261}
+{"level":30,"time":1796462689206,"pid":28240,"hostname":"Anuj","requestId":"4a423c7c-9ab0-46f4-a978-e4a30812c5ba","method":"POST","status":200,"durationMs":260}
+{"level":30,"time":1796462689206,"pid":28240,"hostname":"Anuj","requestId":"2d0a97e1-89a8-49a3-84e4-4424a38b966d","method":"POST","status":200,"durationMs":295}
+{"level":30,"time":1796462689207,"pid":28240,"hostname":"Anuj","requestId":"5f0ddacc-2095-4e6e-a02b-c41f3acf98e7","method":"POST","status":200,"durationMs":260}
+{"level":50,"time":1796462689322,"pid":28240,"hostname":"Anuj","requestId":"3be30125-20ff-4a16-8001-852fa592502b","status":500,"code":"42601"}
+{"level":30,"time":1796462689323,"pid":28240,"hostname":"Anuj","requestId":"3be30125-20ff-4a16-8001-852fa592502b","method":"POST","status":500,"durationMs":39}
+{"level":50,"time":1796462689328,"pid":28240,"hostname":"Anuj","requestId":"0deabd5c-a146-4fe1-a821-a201e6e62747","status":500,"code":"42601"}
+{"level":30,"time":1796462689328,"pid":28240,"hostname":"Anuj","requestId":"0deabd5c-a146-4fe1-a821-a201e6e62747","method":"POST","status":500,"durationMs":43}
+{"level":50,"time":1796462689343,"pid":28240,"hostname":"Anuj","requestId":"5c3ad478-db1b-40f3-a707-938494a941e9","status":500,"code":"42601"}
+{"level":30,"time":1796462689343,"pid":28240,"hostname":"Anuj","requestId":"5c3ad478-db1b-40f3-a707-938494a941e9","method":"POST","status":500,"durationMs":9}
+{"level":50,"time":1796462689355,"pid":28240,"hostname":"Anuj","requestId":"c1997b18-2155-4abd-b5cf-0e09863dde61","status":500,"code":"42601"}
+{"level":30,"time":1796462689356,"pid":28240,"hostname":"Anuj","requestId":"c1997b18-2155-4abd-b5cf-0e09863dde61","method":"POST","status":500,"durationMs":9}
+{"level":30,"time":1796462689360,"pid":28240,"hostname":"Anuj","requestId":"793b9353-4ff3-4b50-882d-8692861bc93b","method":"GET","status":422,"durationMs":2}
+{"level":30,"time":1796462689391,"pid":28240,"hostname":"Anuj","requestId":"1976cab2-5ed0-42d2-9201-d9fae05be9ee","method":"GET","status":200,"durationMs":29}
+{"level":30,"time":1796462689409,"pid":28240,"hostname":"Anuj","requestId":"e6b1f88d-2eac-41a2-baae-3e47e88049d4","method":"GET","status":200,"durationMs":15}
+{"level":30,"time":1796462689413,"pid":28240,"hostname":"Anuj","requestId":"f1115f92-b73f-4997-abeb-0ec020bd7011","method":"GET","status":200,"durationMs":1}
+{"level":30,"time":1796462689416,"pid":28240,"hostname":"Anuj","requestId":"47dcc8fe-1ae2-4df5-ac32-f632285a6aca","method":"GET","status":200,"durationMs":1}
+{"level":30,"time":1796462689420,"pid":28240,"hostname":"Anuj","requestId":"fc9bfc2a-af12-42e1-a388-acecb2083722","method":"GET","status":401,"durationMs":0}
+{"level":30,"time":1796462689436,"pid":28240,"hostname":"Anuj","requestId":"74b23fe5-cdd7-4fb8-9cb2-b6fe99d07e9d","method":"POST","status":201,"durationMs":14}
+{"level":30,"time":1796462689441,"pid":28240,"hostname":"Anuj","requestId":"8a2f262e-09e6-4aa2-9f1f-c86904fb54c0","method":"GET","status":200,"durationMs":3}
+{"level":30,"time":1796462689447,"pid":28240,"hostname":"Anuj","requestId":"8813223f-010b-4c77-9f7c-7d06738b3e04","method":"GET","status":403,"durationMs":2}
+{"level":30,"time":1796462689450,"pid":28240,"hostname":"Anuj","requestId":"c74cf243-7ea4-412e-9ff3-c815a6c83b3f","method":"GET","status":403,"durationMs":1}
+{"level":30,"time":1796462689453,"pid":28240,"hostname":"Anuj","requestId":"823de030-aa42-4062-84c6-aec3b5bbb91d","method":"GET","status":403,"durationMs":1}
+{"level":30,"time":1796462689456,"pid":28240,"hostname":"Anuj","requestId":"8fb70a56-305b-4f1b-9644-2d48f0215b8f","method":"GET","status":200,"durationMs":2}
+{"level":30,"time":1796462689490,"pid":28240,"hostname":"Anuj","requestId":"29d39016-0b40-4457-b1d3-dc1f81137729","method":"POST","status":200,"durationMs":32}
+{"level":30,"time":1796462689498,"pid":28240,"hostname":"Anuj","requestId":"6bead42c-c68e-4811-ad16-c6a69b62642f","method":"POST","status":200,"durationMs":5}
+{"level":30,"time":1796462689502,"pid":28240,"hostname":"Anuj","requestId":"9cb482fc-27c6-4ba6-a519-1132ee8f75e4","method":"GET","status":401,"durationMs":1}
+{"level":30,"time":1796462689506,"pid":28240,"hostname":"Anuj","requestId":"49be8f0b-3cb6-4af6-87f2-3978d814c26a","method":"POST","status":200,"durationMs":2}
+{"level":30,"time":1796462689509,"pid":28240,"hostname":"Anuj","requestId":"db942be7-5459-4e10-8ec0-2f598b446570","method":"GET","status":401,"durationMs":1}
+ ❯ tests/booking.test.ts (6 tests | 3 failed) 693ms
+     × serializes overlapping holds, permits adjacent dates, and restores inventory 52ms
+     × expires holds, rejects mismatched and unsigned callbacks, and handles payment failures 12ms
+     × enforces the PostgreSQL overlap constraint even for direct writes 12ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/booking.test.ts > PostgreSQL reservation capstone > serializes overlapping holds, permits adjacent dates, and restores inventory
+AssertionError: expected [ 500, 500 ] to deeply equal [ 201, 409 ]
+
+- Expected
++ Received
+
+  [
+-   201,
+-   409,
++   500,
++   500,
+  ]
+
+ ❯ tests/booking.test.ts:75:55
+     73|     const tokens=[traveler,other];
+     74|     const results=await Promise.all(tokens.map((token,i)=>hold(token,k…
+     75|     expect(results.map(result=>result.status).sort()).toEqual([201,409…
+       |                                                       ^
+     76|     const winner=results.findIndex(result=>result.status===201);
+     77|     const id=results[winner].body.id;
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  tests/booking.test.ts > PostgreSQL reservation capstone > expires holds, rejects mismatched and unsigned callbacks, and handles payment failures
+AssertionError: expected 500 to be 201 // Object.is equality
+
+- Expected
++ Received
+
+- 201
++ 500
+
+ ❯ tests/booking.test.ts:112:26
+    110|   it("expires holds, rejects mismatched and unsigned callbacks, and ha…
+    111|     const first=await hold(traveler,randomUUID());
+    112|     expect(first.status).toBe(201);
+       |                          ^
+    113|     await pool.query("UPDATE reservations SET expires_at=now()-interva…
+    114|     const second=await hold(other,randomUUID());
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  tests/booking.test.ts > PostgreSQL reservation capstone > enforces the PostgreSQL overlap constraint even for direct writes
+AssertionError: expected 500 to be 201 // Object.is equality
+
+- Expected
++ Received
+
+- 201
++ 500
+
+ ❯ tests/booking.test.ts:133:29
+    131|   it("enforces the PostgreSQL overlap constraint even for direct write…
+    132|     const original=await hold(traveler,randomUUID());
+    133|     expect(original.status).toBe(201);
+       |                             ^
+    134|     await expect(pool.query(`INSERT INTO reservations(user_id,room_id,…
+    135|       cancellation_percent,guest_name,guests,request_key,request_hash)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  3 failed | 3 passed (6)
+   Start at  14:54:47
+   Duration  1.65s (transform 120ms, setup 0ms, import 806ms, tests 693ms, environment 0ms)
+
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path D:\Ayush\Assessment 11\TripSphere\backend
+npm error workspace @tripsphere/backend
+npm error location D:\Ayush\Assessment 11\TripSphere\backend
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c vitest run

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="4" failures="0" errors="0" time="0.4502496">
+    <testsuite name="frontend/tests/form.test.tsx" timestamp="2026-12-05T09:47:31.519Z" hostname="Anuj" tests="4" failures="0" errors="0" skipped="0" time="0.4502496">
+        <testcase classname="frontend/tests/form.test.tsx" name="offers an accessible path from help to booking management" time="0.1388049">
+        </testcase>
+        <testcase classname="frontend/tests/form.test.tsx" name="validates login before sending an incomplete password to the API" time="0.0723123">
+        </testcase>
+        <testcase classname="frontend/tests/form.test.tsx" name="queries the catalog with explicit filters and shows empty search results" time="0.236099">
+        </testcase>
+        <testcase classname="frontend/tests/form.test.tsx" name="surfaces a safe API validation message and formats USD cents" time="0.0018492">
+        </testcase>
+    </testsuite>
+</testsuites>

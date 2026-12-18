@@ -1,0 +1,16 @@
+{
+  "catalogDuringOutage": 200,
+  "verified": true,
+  "after": {
+    "id": "38",
+    "name": "expire-holds",
+    "changed": 0,
+    "finished_at": "2026-12-05T09:41:15.297Z"
+  },
+  "before": {
+    "id": "37",
+    "name": "expire-holds",
+    "changed": 0,
+    "finished_at": "2026-12-05T09:41:00.363Z"
+  }
+}

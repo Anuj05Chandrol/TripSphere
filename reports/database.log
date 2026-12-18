@@ -1,0 +1,24 @@
+{
+  "backup_bytes": 44172,
+  "source": {
+    "properties": 20,
+    "destinations": 8,
+    "rooms": 60,
+    "migrations": [
+      "001.sql",
+      "002.sql"
+    ],
+    "overlap_constraint": "EXCLUDE USING gist (room_id WITH =, stay WITH &&) WHERE ((state = ANY (ARRAY['HOLD'::text, 'PENDING_PAYMENT'::text, 'CONFIRMED'::text])))"
+  },
+  "restored": {
+    "properties": 20,
+    "destinations": 8,
+    "rooms": 60,
+    "migrations": [
+      "001.sql",
+      "002.sql"
+    ],
+    "overlap_constraint": "EXCLUDE USING gist (room_id WITH =, stay WITH &&) WHERE ((state = ANY (ARRAY['HOLD'::text, 'PENDING_PAYMENT'::text, 'CONFIRMED'::text])))"
+  },
+  "verified": true
+}

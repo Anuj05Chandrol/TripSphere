@@ -1,0 +1,233 @@
+ Image tripsphere-search Building 
+ Image tripsphere-api Building 
+ Image tripsphere-worker Building 
+ Image tripsphere-frontend Building 
+ Image tripsphere-migrate Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.47kB done
+#1 DONE 0.0s
+
+#2 [search internal] load build definition from python.Dockerfile
+#2 transferring dockerfile: 351B done
+#2 DONE 0.0s
+
+#3 [migrate internal] load build definition from backend.Dockerfile
+#3 transferring dockerfile: 464B done
+#3 DONE 0.0s
+
+#4 [frontend internal] load build definition from frontend.Dockerfile
+#4 transferring dockerfile: 496B done
+#4 DONE 0.0s
+
+#5 [auth] library/node:pull token for registry-1.docker.io
+#5 DONE 0.0s
+
+#6 [auth] library/python:pull token for registry-1.docker.io
+#6 DONE 0.0s
+
+#7 [frontend internal] load metadata for docker.io/library/node:24-bookworm-slim
+#7 ...
+
+#8 [search internal] load metadata for docker.io/library/python:3.11-slim
+#8 DONE 1.3s
+
+#7 [api internal] load metadata for docker.io/library/node:24-bookworm-slim
+#7 DONE 1.3s
+
+#9 [api internal] load .dockerignore
+#9 transferring context: 178B done
+#9 DONE 0.0s
+
+#10 [search internal] load build context
+#10 transferring context: 276B done
+#10 DONE 0.0s
+
+#11 [search 1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#11 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.0s done
+#11 DONE 0.0s
+
+#12 [search 4/5] RUN python -m venv /app/.venv && /app/.venv/bin/python -m pip install --no-cache-dir -r requirements.txt
+#12 CACHED
+
+#13 [search 3/5] COPY python-services/requirements.txt .
+#13 CACHED
+
+#14 [search 2/5] WORKDIR /app
+#14 CACHED
+
+#15 [search 5/5] COPY python-services .
+#15 CACHED
+
+#16 [migrate 1/9] FROM docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
+#16 resolve docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f 0.0s done
+#16 DONE 0.0s
+
+#17 [migrate internal] load build context
+#17 transferring context: 48.40kB 0.0s done
+#17 DONE 0.0s
+
+#18 [worker 4/9] COPY backend/package.json backend/
+#18 CACHED
+
+#19 [worker 3/9] COPY package*.json ./
+#19 CACHED
+
+#20 [worker 5/9] COPY frontend/package.json frontend/
+#20 CACHED
+
+#21 [worker 2/9] WORKDIR /app
+#21 CACHED
+
+#22 [api 6/9] RUN npm ci --workspace backend --include-workspace-root --no-fund --no-audit
+#22 CACHED
+
+#23 [search] exporting to image
+#23 exporting layers done
+#23 exporting manifest sha256:3bdb9bbe3a18113b0850e0605a6f890eb072532b2365dcba3e2546f7a027bb25 done
+#23 exporting config sha256:a58af00cc0698104fb8c28be66099cb0fabd4e79519d9a660263fc29b39590ec done
+#23 exporting attestation manifest sha256:44354d85f3273153fd3215841cd2d2332f8ef9f87e0f91975fbd61bc80ebd882
+#23 exporting attestation manifest sha256:44354d85f3273153fd3215841cd2d2332f8ef9f87e0f91975fbd61bc80ebd882 0.0s done
+#23 exporting manifest list sha256:3b74605ee1182b91349f65b9b280536048391e19892638de9edf4b3f6bc18c25 0.0s done
+#23 naming to docker.io/library/tripsphere-search:latest done
+#23 unpacking to docker.io/library/tripsphere-search:latest done
+#23 DONE 0.1s
+
+#24 [frontend internal] load build context
+#24 transferring context: 227.28kB 0.0s done
+#24 DONE 0.1s
+
+#25 [migrate 7/9] COPY backend backend
+#25 DONE 0.1s
+
+#21 [frontend 2/9] WORKDIR /app
+#21 CACHED
+
+#26 [frontend 5/9] COPY frontend/package.json frontend/
+#26 CACHED
+
+#27 [frontend 4/9] COPY backend/package.json backend/
+#27 CACHED
+
+#28 [frontend 3/9] COPY package*.json ./
+#28 CACHED
+
+#29 [frontend 6/9] RUN npm ci --workspace frontend --include-workspace-root --no-fund --no-audit
+#29 CACHED
+
+#30 [frontend 7/9] COPY frontend frontend
+#30 DONE 0.0s
+
+#31 [api 8/9] COPY database/migrations database/migrations
+#31 DONE 0.1s
+
+#32 [worker 9/9] COPY database/seeds database/seeds
+#32 DONE 0.1s
+
+#33 [search] resolving provenance for metadata file
+#33 DONE 0.0s
+
+#34 [api] exporting to image
+#34 exporting layers 0.2s done
+#34 exporting manifest sha256:5e529f557e9a8f6466e542cd31e39209e3434c17e27fd161f774bd45b636bacd 0.0s done
+#34 exporting config sha256:6f5162cadd089548c2cdc0b14669089c721739a19de86d1735012d7d4cef51b5 0.0s done
+#34 exporting attestation manifest sha256:f3188361781766a2eb258ebc9534206334cf1ef2ceca150fdb06c246c95e2432
+#34 exporting attestation manifest sha256:f3188361781766a2eb258ebc9534206334cf1ef2ceca150fdb06c246c95e2432 0.0s done
+#34 exporting manifest list sha256:83d068abed7e8e45b3a30887e64d9d4bc4898c4bd7835296a43639e830f788b8 0.0s done
+#34 naming to docker.io/library/tripsphere-api:latest 0.0s done
+#34 unpacking to docker.io/library/tripsphere-api:latest 0.1s done
+#34 DONE 0.6s
+
+#35 [worker] exporting to image
+#35 exporting layers 0.2s done
+#35 exporting manifest sha256:0971c5c1dc0d95c521bef9e48b3c737c9854afddc3e6f0dc96ee5a2394c70cf1 0.0s done
+#35 exporting config sha256:1424d09d5b290029e53c3727d4b27d3014b71a90080e3fa865009ffe8af87e2f 0.0s done
+#35 exporting attestation manifest sha256:f1d0eeb01fc25628488434d0666e1b6281a3c3bc9d44ebcf17d96a8664178e62 0.0s done
+#35 exporting manifest list sha256:71b66b5418d5db95ac738741073df8d70d8971b50379d8c59e4fee970f9ac6d3 0.0s done
+#35 naming to docker.io/library/tripsphere-worker:latest done
+#35 unpacking to docker.io/library/tripsphere-worker:latest 0.1s done
+#35 DONE 0.6s
+
+#36 [migrate] exporting to image
+#36 exporting layers 0.2s done
+#36 exporting manifest sha256:dcce60a7d0843323caa4c14aea76c89fe611bd50d381ee9e5cbd4e2955330e82 0.0s done
+#36 exporting config sha256:d2ed1575ae3ed9edd21aa410e20d3d64fde0dc8ecd59003cbc8f0cba0e16aafa 0.0s done
+#36 exporting attestation manifest sha256:22f20d886ca595ea5cd4b6af4baab105e02aacb27415fd541dfa55c9c5c1b29a 0.0s done
+#36 exporting manifest list sha256:fb195aa73ffe1c56289dae5586606d2b328ec3d4073346c1563eae876f7359fc 0.0s done
+#36 naming to docker.io/library/tripsphere-migrate:latest done
+#36 unpacking to docker.io/library/tripsphere-migrate:latest 0.1s done
+#36 DONE 0.6s
+
+#37 [frontend 8/9] RUN npm run build --workspace frontend
+#37 0.392 
+#37 0.392 > build
+#37 0.392 > next build
+#37 0.392 
+#37 0.678 ▲ Next.js 16.5.0 (Turbopack)
+#37 0.763 ✓ Running next.config.ts took 84ms
+#37 ...
+
+#38 [api] resolving provenance for metadata file
+#38 DONE 0.0s
+
+#37 [frontend 8/9] RUN npm run build --workspace frontend
+#37 0.779 
+#37 0.800   Creating an optimized production build ...
+#37 ...
+
+#39 [worker] resolving provenance for metadata file
+#39 DONE 0.1s
+
+#40 [migrate] resolving provenance for metadata file
+#40 DONE 0.0s
+
+#37 [frontend 8/9] RUN npm run build --workspace frontend
+#37 3.676 ✓ Compiled successfully in 2.9s
+#37 3.679   Running TypeScript ...
+#37 6.208   Finished TypeScript in 2.5s ...
+#37 6.210   Collecting page data using 9 workers ...
+#37 6.558   Generating static pages using 9 workers (0/8) ...
+#37 6.783   Generating static pages using 9 workers (2/8) 
+#37 6.789   Generating static pages using 9 workers (4/8) 
+#37 6.789   Generating static pages using 9 workers (6/8) 
+#37 6.790 ✓ Generating static pages using 9 workers (8/8) in 232ms
+#37 6.794   Finalizing page optimization ...
+#37 6.807 
+#37 6.809 Route (app)
+#37 6.809 ┌ ○ /
+#37 6.809 ├ ○ /_not-found
+#37 6.809 ├ ○ /about
+#37 6.809 ├ ƒ /bookings/[id]
+#37 6.809 ├ ○ /dashboard
+#37 6.809 ├ ○ /help
+#37 6.809 ├ ○ /login
+#37 6.809 ├ ƒ /properties/[id]
+#37 6.809 └ ○ /reset
+#37 6.809 
+#37 6.809 
+#37 6.809 ○  (Static)   prerendered as static content
+#37 6.809 ƒ  (Dynamic)  server-rendered on demand
+#37 6.809 
+#37 DONE 6.8s
+
+#41 [frontend 9/9] WORKDIR /app/frontend
+#41 DONE 0.0s
+
+#42 [frontend] exporting to image
+#42 exporting layers
+#42 exporting layers 1.3s done
+#42 exporting manifest sha256:d1a32d9eed425dcb3a98f8becb1854fa97bbfb4a324278e941148faf97761762 0.0s done
+#42 exporting config sha256:ba29cb10407990136f6eecf0ddd89b328af7f0d2018b46b118d0819da45906ed 0.0s done
+#42 exporting attestation manifest sha256:a66901eca621546a336b9240a714a20fd0936b58167c268cd35dc10eec4744d6 0.0s done
+#42 exporting manifest list sha256:2336ffc491e709c926c15322677ab3cfa545e07628df5bf9d567b48d8b51b2d7 0.0s done
+#42 naming to docker.io/library/tripsphere-frontend:latest done
+#42 unpacking to docker.io/library/tripsphere-frontend:latest
+#42 unpacking to docker.io/library/tripsphere-frontend:latest 0.3s done
+#42 DONE 1.7s
+
+#43 [frontend] resolving provenance for metadata file
+#43 DONE 0.0s
+ Image tripsphere-worker Built 
+ Image tripsphere-api Built 
+ Image tripsphere-frontend Built 
+ Image tripsphere-migrate Built 
+ Image tripsphere-search Built 

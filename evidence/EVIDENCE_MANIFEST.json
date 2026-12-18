@@ -1,0 +1,1625 @@
+[
+  {
+    "id": "TS-001",
+    "assessments": [
+      1
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-01/api-evidence/availability-calendar.json",
+    "description": "availability calendar",
+    "generated_at": "2026-12-05T09:48:49.138698+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-002",
+    "assessments": [
+      1
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-01/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:37:07.500713+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-003",
+    "assessments": [
+      1
+    ],
+    "type": "recording",
+    "path": "evidence/assessment-01/recordings/catalog-search-desktop.webm",
+    "description": "catalog search desktop",
+    "generated_at": "2026-12-05T09:47:38.646634+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-004",
+    "assessments": [
+      1
+    ],
+    "type": "recording",
+    "path": "evidence/assessment-01/recordings/catalog-search-mobile.webm",
+    "description": "catalog search mobile",
+    "generated_at": "2026-12-05T09:47:48.860952+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-005",
+    "assessments": [
+      1
+    ],
+    "type": "recording",
+    "path": "evidence/assessment-01/recordings/property-workspace-desktop.webm",
+    "description": "property workspace desktop",
+    "generated_at": "2026-12-05T09:47:39.707336+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-006",
+    "assessments": [
+      1
+    ],
+    "type": "recording",
+    "path": "evidence/assessment-01/recordings/property-workspace-mobile.webm",
+    "description": "property workspace mobile",
+    "generated_at": "2026-12-05T09:47:50.074891+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-007",
+    "assessments": [
+      1
+    ],
+    "type": "browser trace",
+    "path": "evidence/assessment-01/recordings/public-catalog-desktop.zip",
+    "description": "public catalog desktop",
+    "generated_at": "2026-12-05T09:47:38.615091+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-008",
+    "assessments": [
+      1
+    ],
+    "type": "browser trace",
+    "path": "evidence/assessment-01/recordings/public-catalog-mobile.zip",
+    "description": "public catalog mobile",
+    "generated_at": "2026-12-05T09:47:48.823539+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-009",
+    "assessments": [
+      1
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-01/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:37:07.663466+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-010",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/checkout-desktop.png",
+    "description": "checkout desktop",
+    "generated_at": "2026-12-05T09:47:40.623615+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-011",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/checkout-mobile.png",
+    "description": "checkout mobile",
+    "generated_at": "2026-12-05T09:47:51.298008+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-012",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/details-desktop.png",
+    "description": "details desktop",
+    "generated_at": "2026-12-05T09:47:38.437577+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-013",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/details-mobile.png",
+    "description": "details mobile",
+    "generated_at": "2026-12-05T09:47:48.646963+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-014",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/home-desktop.png",
+    "description": "home desktop",
+    "generated_at": "2026-12-05T09:47:36.823196+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-015",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/home-mobile.png",
+    "description": "home mobile",
+    "generated_at": "2026-12-05T09:47:46.991102+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-016",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/inventory-desktop.png",
+    "description": "inventory desktop",
+    "generated_at": "2026-12-05T09:47:39.659745+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-017",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/inventory-mobile.png",
+    "description": "inventory mobile",
+    "generated_at": "2026-12-05T09:47:50.046357+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-018",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/manager-desktop.png",
+    "description": "manager desktop",
+    "generated_at": "2026-12-05T09:47:39.482032+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-019",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/manager-mobile.png",
+    "description": "manager mobile",
+    "generated_at": "2026-12-05T09:47:49.788609+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-020",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/notifications-desktop.png",
+    "description": "notifications desktop",
+    "generated_at": "2026-12-05T09:47:41.667397+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-021",
+    "assessments": [
+      1
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-01/screenshots/notifications-mobile.png",
+    "description": "notifications mobile",
+    "generated_at": "2026-12-05T09:47:52.571132+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-022",
+    "assessments": [
+      1
+    ],
+    "type": "test report",
+    "path": "evidence/assessment-01/test-results/browser.xml",
+    "description": "browser",
+    "generated_at": "2026-12-05T09:47:55.446727+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-023",
+    "assessments": [
+      1
+    ],
+    "type": "test report",
+    "path": "evidence/assessment-01/test-results/frontend.xml",
+    "description": "frontend",
+    "generated_at": "2026-12-05T09:47:31.520586+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-024",
+    "assessments": [
+      2
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-02/api-evidence/availability.json",
+    "description": "availability",
+    "generated_at": "2026-12-05T09:48:49.131551+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-025",
+    "assessments": [
+      2
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-02/api-evidence/search-lisbon.json",
+    "description": "search lisbon",
+    "generated_at": "2026-12-05T09:48:49.076159+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-026",
+    "assessments": [
+      2
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-02/api-evidence/validation-error.json",
+    "description": "validation error",
+    "generated_at": "2026-12-05T09:48:49.077715+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-027",
+    "assessments": [
+      2
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-02/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:37:07.805876+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-028",
+    "assessments": [
+      2
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-02/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:37:07.978096+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-029",
+    "assessments": [
+      2
+    ],
+    "type": "test report",
+    "path": "evidence/assessment-02/test-results/backend.xml",
+    "description": "backend",
+    "generated_at": "2026-12-05T09:47:34.657862+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-030",
+    "assessments": [
+      3
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-03/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:46:18.554731+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-031",
+    "assessments": [
+      3
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-03/reports/backup-restore.json",
+    "description": "backup restore",
+    "generated_at": "2026-12-05T09:48:53.312323+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-032",
+    "assessments": [
+      3
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-03/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:46:18.707222+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-033",
+    "assessments": [
+      3
+    ],
+    "type": "test report",
+    "path": "evidence/assessment-03/test-results/backend.xml",
+    "description": "backend",
+    "generated_at": "2026-12-05T09:47:34.657862+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-034",
+    "assessments": [
+      4
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-04/api-evidence/unauthenticated.json",
+    "description": "unauthenticated",
+    "generated_at": "2026-12-05T09:48:49.139728+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-035",
+    "assessments": [
+      4
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-04/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:37:08.691309+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-036",
+    "assessments": [
+      4
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-04/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:37:08.818700+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-037",
+    "assessments": [
+      4
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-04/screenshots/admin-users-desktop.png",
+    "description": "admin users desktop",
+    "generated_at": "2026-12-05T09:47:43.115768+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-038",
+    "assessments": [
+      4
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-04/screenshots/admin-users-mobile.png",
+    "description": "admin users mobile",
+    "generated_at": "2026-12-05T09:47:54.514025+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-039",
+    "assessments": [
+      4
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-04/screenshots/support-desktop.png",
+    "description": "support desktop",
+    "generated_at": "2026-12-05T09:47:42.411551+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-040",
+    "assessments": [
+      4
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-04/screenshots/support-mobile.png",
+    "description": "support mobile",
+    "generated_at": "2026-12-05T09:47:53.469393+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-041",
+    "assessments": [
+      4
+    ],
+    "type": "test report",
+    "path": "evidence/assessment-04/test-results/backend.xml",
+    "description": "backend",
+    "generated_at": "2026-12-05T09:47:34.657862+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-042",
+    "assessments": [
+      5
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-05/api-evidence/invalid-quote.json",
+    "description": "invalid quote",
+    "generated_at": "2026-12-05T09:48:49.172842+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-043",
+    "assessments": [
+      5
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-05/api-evidence/quote.json",
+    "description": "quote",
+    "generated_at": "2026-12-05T09:48:49.171503+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-044",
+    "assessments": [
+      5
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-05/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:37:08.981207+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-045",
+    "assessments": [
+      5
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-05/reports/pricing.json",
+    "description": "pricing",
+    "generated_at": "2026-12-05T09:48:49.289006+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-046",
+    "assessments": [
+      5
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-05/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:37:09.150306+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-047",
+    "assessments": [
+      5
+    ],
+    "type": "test report",
+    "path": "evidence/assessment-05/test-results/python.xml",
+    "description": "python",
+    "generated_at": "2026-12-05T09:47:28.555170+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-048",
+    "assessments": [
+      6
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-06/api-evidence/ranked-search.json",
+    "description": "ranked search",
+    "generated_at": "2026-12-05T09:48:49.147053+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-049",
+    "assessments": [
+      6
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-06/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:37:09.307220+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-050",
+    "assessments": [
+      6
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-06/reports/search.json",
+    "description": "search",
+    "generated_at": "2026-12-05T09:48:49.519717+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-051",
+    "assessments": [
+      6
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-06/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:37:09.461644+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-052",
+    "assessments": [
+      6
+    ],
+    "type": "test report",
+    "path": "evidence/assessment-06/test-results/python.xml",
+    "description": "python",
+    "generated_at": "2026-12-05T09:47:28.555170+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-053",
+    "assessments": [
+      7
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-07/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:37:09.855365+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-054",
+    "assessments": [
+      7
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-07/reports/booking-race.json",
+    "description": "booking race",
+    "generated_at": "2026-12-05T09:47:34.525333+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-055",
+    "assessments": [
+      7
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-07/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:37:10.009877+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-056",
+    "assessments": [
+      8
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-08/api-evidence/geocoding.json",
+    "description": "geocoding",
+    "generated_at": "2026-12-05T09:48:49.169915+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-057",
+    "assessments": [
+      8
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-08/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:37:10.167802+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-058",
+    "assessments": [
+      8
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-08/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:37:10.328989+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-059",
+    "assessments": [
+      8
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-08/screenshots/payment-sandbox-desktop.png",
+    "description": "payment sandbox desktop",
+    "generated_at": "2026-12-05T09:47:40.926642+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-060",
+    "assessments": [
+      8
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-08/screenshots/payment-sandbox-mobile.png",
+    "description": "payment sandbox mobile",
+    "generated_at": "2026-12-05T09:47:51.676274+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-061",
+    "assessments": [
+      8
+    ],
+    "type": "test report",
+    "path": "evidence/assessment-08/test-results/backend.xml",
+    "description": "backend",
+    "generated_at": "2026-12-05T09:47:34.657862+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-062",
+    "assessments": [
+      9
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-09/api-evidence/api-ready.json",
+    "description": "api ready",
+    "generated_at": "2026-12-05T09:48:49.228956+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-063",
+    "assessments": [
+      9
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-09/compose-health.json",
+    "description": "compose health",
+    "generated_at": "2026-12-05T09:35:34.549645+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-064",
+    "assessments": [
+      9
+    ],
+    "type": "evidence",
+    "path": "evidence/assessment-09/compose-services.txt",
+    "description": "compose services",
+    "generated_at": "2026-12-05T09:37:26.662915+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-065",
+    "assessments": [
+      9
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-09/full-compose-health.json",
+    "description": "full compose health",
+    "generated_at": "2026-12-05T09:45:05.479526+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-066",
+    "assessments": [
+      9
+    ],
+    "type": "log",
+    "path": "evidence/assessment-09/logs/docker-build.log",
+    "description": "docker build",
+    "generated_at": "2026-12-05T09:44:23.193976+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-067",
+    "assessments": [
+      9
+    ],
+    "type": "log",
+    "path": "evidence/assessment-09/logs/full-compose.log",
+    "description": "full compose",
+    "generated_at": "2026-12-05T09:46:10.169386+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-068",
+    "assessments": [
+      9
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-09/proxy-smoke.json",
+    "description": "proxy smoke",
+    "generated_at": "2026-12-05T09:45:05.649236+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-069",
+    "assessments": [
+      9
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-09/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:46:18.855797+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-070",
+    "assessments": [
+      9
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-09/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:46:19.019972+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-071",
+    "assessments": [
+      10
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-10/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:46:19.167365+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-072",
+    "assessments": [
+      10
+    ],
+    "type": "evidence",
+    "path": "evidence/assessment-10/reports/conflict.txt",
+    "description": "conflict",
+    "generated_at": "2026-12-05T09:40:20.019876+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-073",
+    "assessments": [
+      10
+    ],
+    "type": "evidence",
+    "path": "evidence/assessment-10/reports/history.txt",
+    "description": "history",
+    "generated_at": "2026-12-05T09:48:48.605885+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-074",
+    "assessments": [
+      10
+    ],
+    "type": "evidence",
+    "path": "evidence/assessment-10/reports/tags.txt",
+    "description": "tags",
+    "generated_at": "2026-12-05T09:48:48.635870+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-075",
+    "assessments": [
+      10
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-10/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:46:19.295422+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-076",
+    "assessments": [
+      11
+    ],
+    "type": "log",
+    "path": "evidence/assessment-11/logs/ci.log",
+    "description": "ci",
+    "generated_at": "2026-12-05T09:48:04.765517+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-077",
+    "assessments": [
+      11
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-11/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:37:11.642827+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-078",
+    "assessments": [
+      11
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-11/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:37:11.775264+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-079",
+    "assessments": [
+      12
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-12/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:46:19.441357+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-080",
+    "assessments": [
+      12
+    ],
+    "type": "recording",
+    "path": "evidence/assessment-12/recordings/traveler-booking-and-refund-desktop.webm",
+    "description": "traveler booking and refund desktop",
+    "generated_at": "2026-12-05T09:47:41.696455+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-081",
+    "assessments": [
+      12
+    ],
+    "type": "recording",
+    "path": "evidence/assessment-12/recordings/traveler-booking-and-refund-mobile.webm",
+    "description": "traveler booking and refund mobile",
+    "generated_at": "2026-12-05T09:47:52.599753+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-082",
+    "assessments": [
+      12
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-12/reports/redis-recovery.json",
+    "description": "redis recovery",
+    "generated_at": "2026-12-05T09:41:15.535687+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-083",
+    "assessments": [
+      12
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-12/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:46:19.587650+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-084",
+    "assessments": [
+      12
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-12/screenshots/confirmation-desktop.png",
+    "description": "confirmation desktop",
+    "generated_at": "2026-12-05T09:47:41.126896+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-085",
+    "assessments": [
+      12
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-12/screenshots/confirmation-mobile.png",
+    "description": "confirmation mobile",
+    "generated_at": "2026-12-05T09:47:51.838283+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-086",
+    "assessments": [
+      12
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-12/screenshots/refunded-desktop.png",
+    "description": "refunded desktop",
+    "generated_at": "2026-12-05T09:47:41.359656+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-087",
+    "assessments": [
+      12
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-12/screenshots/refunded-mobile.png",
+    "description": "refunded mobile",
+    "generated_at": "2026-12-05T09:47:52.107723+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-088",
+    "assessments": [
+      12
+    ],
+    "type": "test report",
+    "path": "evidence/assessment-12/test-results/backend.xml",
+    "description": "backend",
+    "generated_at": "2026-12-05T09:47:34.657862+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-089",
+    "assessments": [
+      12
+    ],
+    "type": "test report",
+    "path": "evidence/assessment-12/test-results/browser.xml",
+    "description": "browser",
+    "generated_at": "2026-12-05T09:47:55.446727+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-090",
+    "assessments": [
+      13
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-13/api-evidence/openapi.json",
+    "description": "openapi",
+    "generated_at": "2026-12-05T09:48:49.063964+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-091",
+    "assessments": [
+      13
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-13/api-evidence/tripsphere.postman_collection.json",
+    "description": "tripsphere.postman collection",
+    "generated_at": "2026-12-05T09:48:49.065971+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-092",
+    "assessments": [
+      13
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-13/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:37:12.187443+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-093",
+    "assessments": [
+      13
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-13/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:37:12.337053+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-094",
+    "assessments": [
+      13
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-13/screenshots/swagger-desktop.png",
+    "description": "swagger desktop",
+    "generated_at": "2026-12-05T09:47:43.701810+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-095",
+    "assessments": [
+      13
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-13/screenshots/swagger-mobile.png",
+    "description": "swagger mobile",
+    "generated_at": "2026-12-05T09:47:55.171953+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-096",
+    "assessments": [
+      13
+    ],
+    "type": "test report",
+    "path": "evidence/assessment-13/test-results/backend.xml",
+    "description": "backend",
+    "generated_at": "2026-12-05T09:47:34.657862+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-097",
+    "assessments": [
+      14
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-14/api-evidence/worker-runs.json",
+    "description": "worker runs",
+    "generated_at": "2026-12-05T09:48:49.235767+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-098",
+    "assessments": [
+      14
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-14/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:46:19.736709+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-099",
+    "assessments": [
+      14
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-14/reports/backup-restore.json",
+    "description": "backup restore",
+    "generated_at": "2026-12-05T09:48:53.312323+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-100",
+    "assessments": [
+      14
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-14/reports/proxy-smoke.json",
+    "description": "proxy smoke",
+    "generated_at": "2026-12-05T09:45:05.649236+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-101",
+    "assessments": [
+      14
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-14/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:46:19.889973+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-102",
+    "assessments": [
+      14
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-14/screenshots/readiness-desktop.png",
+    "description": "readiness desktop",
+    "generated_at": "2026-12-05T09:47:42.961860+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-103",
+    "assessments": [
+      14
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-14/screenshots/readiness-mobile.png",
+    "description": "readiness mobile",
+    "generated_at": "2026-12-05T09:47:54.319886+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-104",
+    "assessments": [
+      15
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-15/README.md",
+    "description": "README",
+    "generated_at": "2026-12-05T09:37:13.054056+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-105",
+    "assessments": [
+      15
+    ],
+    "type": "recording",
+    "path": "evidence/assessment-15/recordings/support-and-administration-desktop.webm",
+    "description": "support and administration desktop",
+    "generated_at": "2026-12-05T09:47:43.734853+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-106",
+    "assessments": [
+      15
+    ],
+    "type": "recording",
+    "path": "evidence/assessment-15/recordings/support-and-administration-mobile.webm",
+    "description": "support and administration mobile",
+    "generated_at": "2026-12-05T09:47:55.195645+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-107",
+    "assessments": [
+      15
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/assessment-15/reports/booking-race.json",
+    "description": "booking race",
+    "generated_at": "2026-12-05T09:47:34.525333+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-108",
+    "assessments": [
+      15
+    ],
+    "type": "documentation",
+    "path": "evidence/assessment-15/scorecard.md",
+    "description": "scorecard",
+    "generated_at": "2026-12-05T09:37:13.182934+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-109",
+    "assessments": [
+      15
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-15/screenshots/incident-dashboard-desktop.png",
+    "description": "incident dashboard desktop",
+    "generated_at": "2026-12-05T09:47:43.265158+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-110",
+    "assessments": [
+      15
+    ],
+    "type": "screenshot",
+    "path": "evidence/assessment-15/screenshots/incident-dashboard-mobile.png",
+    "description": "incident dashboard mobile",
+    "generated_at": "2026-12-05T09:47:54.717957+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-111",
+    "assessments": [
+      7,
+      12,
+      15
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/capstone/booking-race.json",
+    "description": "booking race",
+    "generated_at": "2026-12-05T09:47:34.525333+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-112",
+    "assessments": [
+      3,
+      14
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/database/backup-restore.json",
+    "description": "backup restore",
+    "generated_at": "2026-12-05T09:48:53.312323+00:00",
+    "verification_status": "verified by script"
+  },
+  {
+    "id": "TS-113",
+    "assessments": [
+      3,
+      14
+    ],
+    "type": "schema",
+    "path": "evidence/database/schema.sql",
+    "description": "schema",
+    "generated_at": "2026-12-05T09:48:50.246193+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-114",
+    "assessments": [
+      15
+    ],
+    "type": "documentation",
+    "path": "evidence/incidents/cancellation-failure.md",
+    "description": "cancellation failure",
+    "generated_at": "2026-12-05T09:42:35.924277+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-115",
+    "assessments": [
+      15
+    ],
+    "type": "documentation",
+    "path": "evidence/incidents/double-booking.md",
+    "description": "double booking",
+    "generated_at": "2026-12-05T09:42:35.369687+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-116",
+    "assessments": [
+      15
+    ],
+    "type": "documentation",
+    "path": "evidence/incidents/payment-mismatch.md",
+    "description": "payment mismatch",
+    "generated_at": "2026-12-05T09:42:35.728251+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-117",
+    "assessments": [
+      15
+    ],
+    "type": "documentation",
+    "path": "evidence/incidents/provider-outage.md",
+    "description": "provider outage",
+    "generated_at": "2026-12-05T09:42:36.108153+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-118",
+    "assessments": [
+      15
+    ],
+    "type": "documentation",
+    "path": "evidence/incidents/stale-inventory.md",
+    "description": "stale inventory",
+    "generated_at": "2026-12-05T09:42:35.547601+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-119",
+    "assessments": [
+      10
+    ],
+    "type": "evidence",
+    "path": "evidence/local-git/branches.txt",
+    "description": "branches",
+    "generated_at": "2026-12-05T09:48:48.576314+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-120",
+    "assessments": [
+      10
+    ],
+    "type": "evidence",
+    "path": "evidence/local-git/conflict.txt",
+    "description": "conflict",
+    "generated_at": "2026-12-05T09:40:20.019876+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-121",
+    "assessments": [
+      10
+    ],
+    "type": "evidence",
+    "path": "evidence/local-git/history.txt",
+    "description": "history",
+    "generated_at": "2026-12-05T09:48:48.605885+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-122",
+    "assessments": [
+      10
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/local-git/remotes.json",
+    "description": "remotes",
+    "generated_at": "2026-12-05T09:48:48.689669+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-123",
+    "assessments": [
+      10
+    ],
+    "type": "evidence",
+    "path": "evidence/local-git/tags.txt",
+    "description": "tags",
+    "generated_at": "2026-12-05T09:48:48.635870+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-124",
+    "assessments": [
+      5,
+      6
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/performance/pricing.json",
+    "description": "pricing",
+    "generated_at": "2026-12-05T09:48:49.289006+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-125",
+    "assessments": [
+      5,
+      6
+    ],
+    "type": "machine-readable evidence",
+    "path": "evidence/performance/search.json",
+    "description": "search",
+    "generated_at": "2026-12-05T09:48:49.519717+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-126",
+    "assessments": [
+      12
+    ],
+    "type": "log",
+    "path": "reports/admin-browser.log",
+    "description": "admin browser",
+    "generated_at": "2026-12-05T09:39:55.639636+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-127",
+    "assessments": [
+      12
+    ],
+    "type": "machine-readable evidence",
+    "path": "reports/backend-coverage/coverage-summary.json",
+    "description": "coverage summary",
+    "generated_at": "2026-12-05T09:47:34.661410+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-128",
+    "assessments": [
+      12
+    ],
+    "type": "log",
+    "path": "reports/backend-initial.log",
+    "description": "backend initial",
+    "generated_at": "2026-12-05T09:24:49.722977+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-129",
+    "assessments": [
+      12
+    ],
+    "type": "log",
+    "path": "reports/backend.log",
+    "description": "backend",
+    "generated_at": "2026-12-05T09:30:24.222307+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-130",
+    "assessments": [
+      12
+    ],
+    "type": "test report",
+    "path": "reports/backend.xml",
+    "description": "backend",
+    "generated_at": "2026-12-05T09:47:34.657862+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-131",
+    "assessments": [
+      12
+    ],
+    "type": "log",
+    "path": "reports/browser.log",
+    "description": "browser",
+    "generated_at": "2026-12-05T09:25:17.353675+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-132",
+    "assessments": [
+      12
+    ],
+    "type": "test report",
+    "path": "reports/browser.xml",
+    "description": "browser",
+    "generated_at": "2026-12-05T09:47:55.446727+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-133",
+    "assessments": [
+      11
+    ],
+    "type": "log",
+    "path": "reports/build.log",
+    "description": "build",
+    "generated_at": "2026-12-05T09:30:36.545592+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-134",
+    "assessments": [
+      11
+    ],
+    "type": "log",
+    "path": "reports/ci-admin-initial.log",
+    "description": "ci admin initial",
+    "generated_at": "2026-12-05T09:38:24.500951+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-135",
+    "assessments": [
+      11
+    ],
+    "type": "log",
+    "path": "reports/ci-initial.log",
+    "description": "ci initial",
+    "generated_at": "2026-12-05T09:36:04.731463+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-136",
+    "assessments": [
+      11
+    ],
+    "type": "log",
+    "path": "reports/ci-typecheck-initial.log",
+    "description": "ci typecheck initial",
+    "generated_at": "2026-12-05T09:46:47.381691+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-137",
+    "assessments": [
+      11
+    ],
+    "type": "log",
+    "path": "reports/ci.log",
+    "description": "ci",
+    "generated_at": "2026-12-05T09:48:04.765517+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-138",
+    "assessments": [
+      12
+    ],
+    "type": "log",
+    "path": "reports/database.log",
+    "description": "database",
+    "generated_at": "2026-12-05T09:32:43.054322+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-139",
+    "assessments": [
+      11
+    ],
+    "type": "log",
+    "path": "reports/docker-build-initial.log",
+    "description": "docker build initial",
+    "generated_at": "2026-12-05T09:39:00.845016+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-140",
+    "assessments": [
+      11
+    ],
+    "type": "log",
+    "path": "reports/docker-build.log",
+    "description": "docker build",
+    "generated_at": "2026-12-05T09:44:23.193976+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-141",
+    "assessments": [
+      12
+    ],
+    "type": "log",
+    "path": "reports/evidence-generation.log",
+    "description": "evidence generation",
+    "generated_at": "2026-12-05T09:48:54.164848+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-142",
+    "assessments": [
+      12
+    ],
+    "type": "machine-readable evidence",
+    "path": "reports/frontend-coverage/coverage-summary.json",
+    "description": "coverage summary",
+    "generated_at": "2026-12-05T09:47:31.527348+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-143",
+    "assessments": [
+      12
+    ],
+    "type": "log",
+    "path": "reports/frontend-unit.log",
+    "description": "frontend unit",
+    "generated_at": "2026-12-05T09:45:52.237586+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-144",
+    "assessments": [
+      12
+    ],
+    "type": "test report",
+    "path": "reports/frontend.xml",
+    "description": "frontend",
+    "generated_at": "2026-12-05T09:47:31.520586+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-145",
+    "assessments": [
+      12
+    ],
+    "type": "log",
+    "path": "reports/python.log",
+    "description": "python",
+    "generated_at": "2026-12-05T09:24:43.126906+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-146",
+    "assessments": [
+      12
+    ],
+    "type": "test report",
+    "path": "reports/python.xml",
+    "description": "python",
+    "generated_at": "2026-12-05T09:47:28.555170+00:00",
+    "verification_status": "recorded"
+  },
+  {
+    "id": "TS-147",
+    "assessments": [
+      12
+    ],
+    "type": "log",
+    "path": "reports/redis-recovery.log",
+    "description": "redis recovery",
+    "generated_at": "2026-12-05T09:41:15.536917+00:00",
+    "verification_status": "recorded"
+  }
+]

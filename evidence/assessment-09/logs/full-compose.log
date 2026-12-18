@@ -1,0 +1,70 @@
+migrate-1  | Synthetic catalog and demo accounts ready
+search-1   | INFO:     Started server process [1]
+redis-1    | 1:C 05 Dec 2026 09:44:24.372 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+search-1   | INFO:     Waiting for application startup.
+search-1   | INFO:     Application startup complete.
+search-1   | INFO:     Uvicorn running on http://0.0.0.0:8100 (Press CTRL+C to quit)
+search-1   | INFO:     127.0.0.1:44698 - "GET /ready HTTP/1.1" 200 OK
+api-1      | {"level":30,"time":1796463894130,"msg":"TripSphere API listening"}
+redis-1    | 1:C 05 Dec 2026 09:44:24.372 * Redis version=7.4.12, bits=64, commit=00000000, modified=0, pid=1, just started
+api-1      | {"level":30,"time":1796463898605,"requestId":"ca106b63-9c28-4976-9850-e2badbc6a36c","method":"GET","status":200,"durationMs":116}
+api-1      | {"level":30,"time":1796463903751,"requestId":"444bf3cd-26f0-41d2-a422-cc8cd74b7801","method":"GET","status":200,"durationMs":7}
+redis-1    | 1:C 05 Dec 2026 09:44:24.372 * Configuration loaded
+search-1   | INFO:     127.0.0.1:44704 - "GET /ready HTTP/1.1" 200 OK
+redis-1    | 1:M 05 Dec 2026 09:44:24.372 * monotonic clock: POSIX clock_gettime
+search-1   | INFO:     192.168.48.6:48750 - "GET /ready HTTP/1.1" 200 OK
+redis-1    | 1:M 05 Dec 2026 09:44:24.373 * Running mode=standalone, port=6379.
+api-1      | {"level":30,"time":1796463905597,"requestId":"4c607337-d2f9-4cc0-987e-2e5ca99578a5","method":"GET","status":200,"durationMs":108}
+search-1   | INFO:     127.0.0.1:35244 - "GET /ready HTTP/1.1" 200 OK
+search-1   | INFO:     192.168.48.6:54036 - "GET /ready HTTP/1.1" 200 OK
+search-1   | INFO:     192.168.48.6:54036 - "GET /v1/properties?limit=1 HTTP/1.1" 200 OK
+redis-1    | 1:M 05 Dec 2026 09:44:24.373 * Server initialized
+search-1   | INFO:     Shutting down
+redis-1    | 1:M 05 Dec 2026 09:44:24.373 * Ready to accept connections tcp
+redis-1    | 1:signal-handler (1796463906) Received SIGTERM scheduling shutdown...
+redis-1    | 1:M 05 Dec 2026 09:45:06.074 * User requested shutdown...
+search-1   | INFO:     Waiting for application shutdown.
+redis-1    | 1:M 05 Dec 2026 09:45:06.074 # Redis is now ready to exit, bye bye...
+search-1   | INFO:     Application shutdown complete.
+search-1   | INFO:     Finished server process [1]
+frontend-1  | ▲ Next.js 16.5.0
+frontend-1  | - Local:         http://localhost:3000
+frontend-1  | - Network:       http://0.0.0.0:3000
+frontend-1  | ✓ Ready in 124ms
+frontend-1  | ✓ Running next.config.ts took 65ms
+db-1        |  done
+db-1        | server stopped
+db-1        | 
+db-1        | PostgreSQL init process complete; ready for start up.
+db-1        | 
+db-1        | 2026-12-05 09:44:43.459 UTC [1] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+db-1        | 2026-12-05 09:44:43.459 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+db-1        | 2026-12-05 09:44:43.459 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+db-1        | 2026-12-05 09:44:43.470 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+db-1        | 2026-12-05 09:44:43.510 UTC [86] LOG:  database system was shut down at 2026-12-05 09:44:43 UTC
+db-1        | 2026-12-05 09:44:43.588 UTC [1] LOG:  database system is ready to accept connections
+db-1        | 2026-12-05 09:45:06.957 UTC [1] LOG:  received fast shutdown request
+db-1        | 2026-12-05 09:45:06.969 UTC [1] LOG:  aborting any active transactions
+db-1        | 2026-12-05 09:45:06.971 UTC [1] LOG:  background worker "logical replication launcher" (PID 89) exited with exit code 1
+db-1        | 2026-12-05 09:45:06.972 UTC [84] LOG:  shutting down
+db-1        | 2026-12-05 09:45:06.978 UTC [84] LOG:  checkpoint starting: shutdown immediate
+db-1        | 2026-12-05 09:45:07.958 UTC [84] LOG:  checkpoint complete: wrote 359 buffers (2.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.559 s, sync=0.389 s, total=0.987 s; sync files=191, longest=0.014 s, average=0.003 s; distance=2120 kB, estimate=2120 kB; lsn=0/1B411B0, redo lsn=0/1B411B0
+db-1        | 2026-12-05 09:45:08.087 UTC [1] LOG:  database system is shut down
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: worker process 23 exited with code 0
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: worker process 25 exited with code 0
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: signal 29 (SIGIO) received
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: signal 17 (SIGCHLD) received from 30
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: worker process 21 exited with code 0
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: worker process 22 exited with code 0
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: worker process 29 exited with code 0
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: worker process 30 exited with code 0
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: signal 29 (SIGIO) received
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: signal 17 (SIGCHLD) received from 26
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: worker process 26 exited with code 0
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: signal 29 (SIGIO) received
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: signal 17 (SIGCHLD) received from 28
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: worker process 24 exited with code 0
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: worker process 27 exited with code 0
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: worker process 28 exited with code 0
+proxy-1     | 2026/12/05 09:45:05 [notice] 1#1: exit

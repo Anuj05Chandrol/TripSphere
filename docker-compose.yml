@@ -1,0 +1,101 @@
+name: tripsphere
+x-backend: &backend
+  build:
+    context: .
+    dockerfile: infrastructure/docker/backend.Dockerfile
+  environment:
+    DATABASE_URL: postgresql://${POSTGRES_USER:-tripsphere}:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-tripsphere}
+    REDIS_URL: redis://redis:6379
+    PRICING_ORIGIN: http://search:8100
+    API_HOST: 0.0.0.0
+    JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET}
+    WEBHOOK_SECRET: ${WEBHOOK_SECRET:?set WEBHOOK_SECRET}
+    DEMO_PASSWORD: ${DEMO_PASSWORD:-TripSphere-Demo-2026!}
+  restart: unless-stopped
+services:
+  db:
+    image: postgres:17-bookworm
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-tripsphere}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB:-tripsphere}
+    volumes: ["./database/data-compose:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server","--save","","--appendonly","no"]
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  migrate:
+    <<: *backend
+    command: ["node","node_modules/tsx/dist/cli.mjs","backend/src/setup.ts"]
+    restart: "no"
+    depends_on:
+      db:
+        condition: service_healthy
+  search:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/python.Dockerfile
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-tripsphere}:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-tripsphere}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD","/app/.venv/bin/python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8100/ready')"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  api:
+    <<: *backend
+    depends_on:
+      search:
+        condition: service_healthy
+    volumes: ["./logs:/app/logs"]
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:4100/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  worker:
+    <<: *backend
+    command: ["node","node_modules/tsx/dist/cli.mjs","backend/src/worker.ts"]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+  frontend:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/frontend.Dockerfile
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:3000').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  proxy:
+    image: nginx:alpine
+    restart: unless-stopped
+    ports: ["127.0.0.1:8088:8080"]
+    volumes: ["./infrastructure/nginx/local.conf:/etc/nginx/conf.d/default.conf:ro"]
+    depends_on:
+      frontend:
+        condition: service_healthy
+      api:
+        condition: service_healthy

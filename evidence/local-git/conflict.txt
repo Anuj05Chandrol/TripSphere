@@ -1,0 +1,48 @@
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+Auto-merging documentation/REVIEW_CHECKLIST.md
+CONFLICT (content): Merge conflict in documentation/REVIEW_CHECKLIST.md
+Automatic merge failed; fix conflicts and then commit the result.
+UU documentation/REVIEW_CHECKLIST.md
+ M frontend/app/dashboard/page.tsx
+ M package-lock.json
+ M package.json
+?? .dockerignore
+?? .env.example
+?? .github/
+?? README.md
+?? compose.data.yml
+?? docker-compose.yml
+?? documentation/ACCEPTANCE_CRITERIA_MATRIX.md
+?? documentation/API_DESIGN.md
+?? documentation/ASSESSMENT_SCORECARD.md
+?? documentation/ASSESSMENT_TRACKER.md
+?? documentation/AUTHENTICATION_AND_SECURITY.md
+?? documentation/BACKEND_ARCHITECTURE.md
+?? documentation/BACKGROUND_JOBS.md
+?? documentation/BACKUP_AND_RESTORE.md
+?? documentation/DATABASE_DESIGN.md
+?? documentation/FRONTEND_ARCHITECTURE.md
+?? documentation/INCIDENT_RESPONSE.md
+?? documentation/INTEGRATIONS.md
+?? documentation/INVENTORY_CONSISTENCY.md
+?? documentation/LEARNER_IMPLEMENTATION_CHECKLIST.md
+?? documentation/LOCAL_CICD.md
+?? documentation/LOCAL_DEPLOYMENT_GUIDE.md
+?? documentation/LOCAL_GIT_WORKFLOW.md
+?? documentation/LOGGING_AND_MONITORING.md
+?? documentation/PAYMENT_SANDBOX.md
+?? documentation/PERFORMANCE_REPORT.md
+?? documentation/PRICING_ENGINE.md
+?? documentation/PROJECT_OVERVIEW.md
+?? documentation/PYTHON_SERVICE_ARCHITECTURE.md
+?? documentation/REQUIRED_DELIVERABLES.md
+?? documentation/RESERVATION_LIFECYCLE.md
+?? documentation/SYSTEM_ARCHITECTURE.md
+?? documentation/TESTING_STRATEGY.md
+?? eslint.config.mjs
+?? evidence/
+?? infrastructure/
+?? reports/
+?? scripts/
+82c61f5 merge: combine inventory and payment review requirements

@@ -1,0 +1,23 @@
+* cf1cd75 (HEAD -> main, tag: v0.1.0-local) docs: stage reproducible assessment artifacts
+* 08d75aa feat: verify local stack, guest rosters, and travel workflows
+*   5ea5212 merge: adopt reviewed booking checklist
+|\  
+| *   82c61f5 (feature/payment-integration) merge: combine inventory and payment review requirements
+| |\  
+| | * f5f34f3 (feature/inventory-management) docs: require concurrent inventory evidence in review
+| |/  
+|/|   
+| * 057a742 docs: require payment recovery evidence in review
+|/  
+* b9c98d8 docs: state booking review checklist
+*   d115add merge: integrate TripSphere application
+|\  
+| *   a0026ac (develop) merge: review browser booking journey
+| |\  
+| | * 771882c (feature/travel-interface) feat: connect traveler and staff interfaces
+| |/  
+| * 47b4e66 merge: review booking lifecycle and concurrency checks
+|/| 
+| * c659787 (feature/booking-state) feat: enforce booking lifecycle and staff permissions
+|/  
+* 8dd68f4 feat: add PostgreSQL catalog and pricing foundation

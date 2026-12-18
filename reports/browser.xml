@@ -1,0 +1,62 @@
+<testsuites id="" name="" tests="8" failures="0" skipped="0" errors="0" time="20.266851000000003">
+<testsuite name="travel.spec.ts" timestamp="2026-12-05T09:47:35.201Z" hostname="desktop" tests="4" failures="0" skipped="0" time="8.011" errors="0">
+<testcase name="searches the catalog and opens a property" classname="travel.spec.ts" time="2.934">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\travel-searches-the-catalog-and-opens-a-property-desktop\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="signs in as property manager and loads workspace" classname="travel.spec.ts" time="1.048">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\travel-signs-in-as-property-manager-and-loads-workspace-desktop\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="traveler holds a room, pays, and receives a cancellation refund" classname="travel.spec.ts" time="1.985">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\travel-traveler-holds-a-ro-1781b-eives-a-cancellation-refund-desktop\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="opens support and administration views and live Swagger" classname="travel.spec.ts" time="2.044">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\travel-opens-support-and-a-41181-tion-views-and-live-Swagger-desktop\video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="travel.spec.ts" timestamp="2026-12-05T09:47:35.201Z" hostname="mobile" tests="4" failures="0" skipped="0" time="10.546" errors="0">
+<testcase name="searches the catalog and opens a property" classname="travel.spec.ts" time="4.234">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\travel-searches-the-catalog-and-opens-a-property-mobile\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="signs in as property manager and loads workspace" classname="travel.spec.ts" time="1.203">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\travel-signs-in-as-property-manager-and-loads-workspace-mobile\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="traveler holds a room, pays, and receives a cancellation refund" classname="travel.spec.ts" time="2.645">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\travel-traveler-holds-a-ro-1781b-eives-a-cancellation-refund-mobile\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="opens support and administration views and live Swagger" classname="travel.spec.ts" time="2.464">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\travel-opens-support-and-a-41181-tion-views-and-live-Swagger-mobile\video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

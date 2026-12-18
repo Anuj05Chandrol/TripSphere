@@ -1,0 +1,356 @@
+ Image tripsphere-search Building 
+ Image tripsphere-api Building 
+ Image tripsphere-worker Building 
+ Image tripsphere-frontend Building 
+ Image tripsphere-migrate Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.47kB done
+#1 DONE 0.0s
+
+#2 [api internal] load build definition from backend.Dockerfile
+#2 transferring dockerfile: 439B 0.0s done
+#2 DONE 0.1s
+
+#3 [search internal] load build definition from python.Dockerfile
+#3 transferring dockerfile: 351B 0.0s done
+#3 DONE 0.1s
+
+#4 [frontend internal] load build definition from frontend.Dockerfile
+#4 transferring dockerfile: 471B 0.0s done
+#4 DONE 0.1s
+
+#5 [worker internal] load metadata for docker.io/library/node:24-bookworm-slim
+#5 ...
+
+#6 [auth] library/python:pull token for registry-1.docker.io
+#6 DONE 0.0s
+
+#7 [auth] library/node:pull token for registry-1.docker.io
+#7 DONE 0.0s
+
+#8 [search internal] load metadata for docker.io/library/python:3.11-slim
+#8 DONE 2.0s
+
+#5 [worker internal] load metadata for docker.io/library/node:24-bookworm-slim
+#5 DONE 2.0s
+
+#9 [api internal] load .dockerignore
+#9 transferring context: 178B 0.0s done
+#9 DONE 0.0s
+
+#10 [frontend internal] load build context
+#10 DONE 0.0s
+
+#11 [worker 1/9] FROM docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
+#11 resolve docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
+#11 resolve docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f 0.0s done
+#11 DONE 0.1s
+
+#12 [search 1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#12 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.0s done
+#12 DONE 0.1s
+
+#13 [search internal] load build context
+#13 transferring context: 8.75kB 0.0s done
+#13 DONE 0.0s
+
+#14 [search 2/5] WORKDIR /app
+#14 CACHED
+
+#15 [search 3/5] COPY python-services/requirements.txt .
+#15 DONE 0.1s
+
+#16 [api internal] load build context
+#16 transferring context: 286.14kB 0.1s done
+#16 DONE 0.1s
+
+#10 [frontend internal] load build context
+#10 transferring context: 1.45MB 0.2s done
+#10 DONE 0.2s
+
+#16 [worker internal] load build context
+#16 DONE 0.1s
+
+#17 [migrate 2/9] WORKDIR /app
+#17 CACHED
+
+#18 [worker 3/9] COPY package*.json ./
+#18 DONE 0.1s
+
+#19 [frontend 4/9] COPY backend/package.json backend/
+#19 DONE 0.0s
+
+#20 [api 5/9] COPY frontend/package.json frontend/
+#20 DONE 0.1s
+
+#21 [frontend 3/9] COPY package*.json ./
+#21 CACHED
+
+#22 [frontend 4/9] COPY backend/package.json backend/
+#22 CACHED
+
+#23 [frontend 5/9] COPY frontend/package.json frontend/
+#23 CACHED
+
+#24 [worker 6/9] RUN npm ci --workspace backend --no-fund --no-audit
+#24 8.406 npm warn deprecated node-abort-controller@3.1.1: This package is no longer needed on supported Node.js versions. Node.js 16+ includes AbortController and AbortSignal as built-in globals. All Node.js versions requiring this polyfill are end-of-life. Use the built-in globals instead.
+#24 ...
+
+#25 [search 4/5] RUN python -m venv /app/.venv && /app/.venv/bin/python -m pip install --no-cache-dir -r requirements.txt
+#25 ...
+
+#26 [frontend 6/9] RUN npm ci --workspace frontend --no-fund --no-audit
+#26 ...
+
+#24 [worker 6/9] RUN npm ci --workspace backend --no-fund --no-audit
+#24 10.46 npm warn deprecated cron-parser@4.9.0: v4 is no longer maintained, upgrade to v5
+#24 ...
+
+#25 [search 4/5] RUN python -m venv /app/.venv && /app/.venv/bin/python -m pip install --no-cache-dir -r requirements.txt
+#25 24.60 Collecting fastapi==0.116.1 (from -r requirements.txt (line 1))
+#25 25.60   Downloading fastapi-0.116.1-py3-none-any.whl.metadata (28 kB)
+#25 27.60 Collecting uvicorn==0.35.0 (from -r requirements.txt (line 2))
+#25 27.61   Downloading uvicorn-0.35.0-py3-none-any.whl.metadata (6.5 kB)
+#25 30.63 Collecting sqlalchemy==2.0.43 (from -r requirements.txt (line 3))
+#25 30.84   Downloading sqlalchemy-2.0.43-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.6 kB)
+#25 31.20 Collecting psycopg==3.2.9 (from psycopg[binary]==3.2.9->-r requirements.txt (line 4))
+#25 31.21   Downloading psycopg-3.2.9-py3-none-any.whl.metadata (4.5 kB)
+#25 32.09 Collecting pytest==8.4.1 (from -r requirements.txt (line 5))
+#25 32.10   Downloading pytest-8.4.1-py3-none-any.whl.metadata (7.7 kB)
+#25 32.18 Collecting httpx==0.28.1 (from -r requirements.txt (line 6))
+#25 32.18   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+#25 32.87 Collecting ruff==0.12.9 (from -r requirements.txt (line 7))
+#25 33.13   Downloading ruff-0.12.9-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (25 kB)
+#25 33.24 Collecting starlette<0.48.0,>=0.40.0 (from fastapi==0.116.1->-r requirements.txt (line 1))
+#25 33.26   Downloading starlette-0.47.3-py3-none-any.whl.metadata (6.2 kB)
+#25 33.59 Collecting pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4 (from fastapi==0.116.1->-r requirements.txt (line 1))
+#25 33.60   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#25 34.56      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 144.0/144.0 kB 141.9 kB/s eta 0:00:00
+#25 34.65 Collecting typing-extensions>=4.8.0 (from fastapi==0.116.1->-r requirements.txt (line 1))
+#25 34.69   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#25 35.03 Collecting click>=7.0 (from uvicorn==0.35.0->-r requirements.txt (line 2))
+#25 35.68   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#25 35.70 Collecting h11>=0.8 (from uvicorn==0.35.0->-r requirements.txt (line 2))
+#25 36.25   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#25 ...
+
+#24 [worker 6/9] RUN npm ci --workspace backend --no-fund --no-audit
+#24 38.59 
+#24 38.59 added 172 packages in 38s
+#24 38.59 npm warn install-scripts 3 packages have install scripts not yet covered by allowScripts:
+#24 38.59 npm warn install-scripts   @scarf/scarf@1.4.0 (postinstall: node ./report.js)
+#24 38.59 npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+#24 38.59 npm warn install-scripts   msgpackr-extract@3.0.7 (install: node-gyp-build-optional-packages)
+#24 38.59 npm warn install-scripts
+#24 38.59 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+#24 38.59 npm notice
+#24 38.59 npm notice New major version of npm available! 11.21.3 -> 12.2.3
+#24 38.59 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#24 38.59 npm notice To update run: npm install -g npm@12.2.3
+#24 38.59 npm notice
+#24 DONE 38.8s
+
+#25 [search 4/5] RUN python -m venv /app/.venv && /app/.venv/bin/python -m pip install --no-cache-dir -r requirements.txt
+#25 ...
+
+#24 [api 6/9] RUN npm ci --workspace backend --no-fund --no-audit
+#24 DONE 38.8s
+
+#27 [worker 7/9] COPY backend backend
+#27 DONE 0.1s
+
+#28 [worker 8/9] COPY database/migrations database/migrations
+#28 DONE 0.0s
+
+#28 [api 8/9] COPY database/migrations database/migrations
+#28 DONE 0.0s
+
+#29 [api 9/9] COPY database/seeds database/seeds
+#29 DONE 0.0s
+
+#30 [migrate] exporting to image
+#30 exporting layers
+#30 exporting layers 2.6s done
+#30 exporting manifest sha256:ba885c48f0e9ed88a1c3b9cdef24baedcdad0145c459d78905c9190428c2dc17 0.0s done
+#30 exporting config sha256:1280149f467a985a038bcf3f2b3dcba250154f7c8cbf2fd185846c797cdc3909 0.0s done
+#30 exporting attestation manifest sha256:f614c69ba002569d19d4c9f57679b42554274f67ad5516c24c7c1938efddbaeb
+#30 exporting attestation manifest sha256:f614c69ba002569d19d4c9f57679b42554274f67ad5516c24c7c1938efddbaeb 0.0s done
+#30 exporting manifest list sha256:127a51d7a54abb8fda343a80125f9c731564adcb4b34c0362693bf0fb1907bfb 0.0s done
+#30 naming to docker.io/library/tripsphere-migrate:latest done
+#30 unpacking to docker.io/library/tripsphere-migrate:latest
+#30 unpacking to docker.io/library/tripsphere-migrate:latest 1.2s done
+#30 DONE 4.0s
+
+#31 [worker] exporting to image
+#31 exporting layers 2.6s done
+#31 exporting manifest sha256:cbd6ccadfc554700e2235efcd1ac47b42dd33c46102bafdc3342e78be3bf7782 0.0s done
+#31 exporting config sha256:b2802f7447161c09c6e427fa9c0b8e366190e3cf07cd4092e9efb530b1cdd7aa 0.0s done
+#31 exporting attestation manifest sha256:9edb715ae0861d8af2e1f8604f448ae1fef14c5eafc8528cf2b69e429a0372a1 0.0s done
+#31 exporting manifest list sha256:36f0103c84176b2198ff3804ad397174707afa865fb8eb94808de5968c6435ed 0.0s done
+#31 naming to docker.io/library/tripsphere-worker:latest done
+#31 unpacking to docker.io/library/tripsphere-worker:latest 1.2s done
+#31 DONE 4.0s
+
+#32 [api] exporting to image
+#32 exporting layers 2.6s done
+#32 exporting manifest sha256:a42afa76772f24746a6544143b4ba97a2dfa8e4ff400f970fedc047a18b3a91d 0.0s done
+#32 exporting config sha256:61c783da19578e54fe65af11199f732796085e592b69413d370282d1b9c9df0a 0.0s done
+#32 exporting attestation manifest sha256:21e8e341689093848e6bb5ec899a2fd135d9d897b2c745f6c6c53686d9e0066b 0.0s done
+#32 exporting manifest list sha256:ab2a31c5fc711a68143ee90552920feda7d7fd32bbdd8b5308808a5741f6235a 0.0s done
+#32 naming to docker.io/library/tripsphere-api:latest done
+#32 unpacking to docker.io/library/tripsphere-api:latest 1.3s done
+#32 DONE 4.0s
+
+#25 [search 4/5] RUN python -m venv /app/.venv && /app/.venv/bin/python -m pip install --no-cache-dir -r requirements.txt
+#25 ...
+
+#33 [api] resolving provenance for metadata file
+#33 DONE 0.1s
+
+#34 [migrate] resolving provenance for metadata file
+#34 DONE 0.0s
+
+#35 [worker] resolving provenance for metadata file
+#35 DONE 0.1s
+
+#25 [search 4/5] RUN python -m venv /app/.venv && /app/.venv/bin/python -m pip install --no-cache-dir -r requirements.txt
+#25 45.79 Collecting greenlet>=1 (from sqlalchemy==2.0.43->-r requirements.txt (line 3))
+#25 45.80   Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#25 45.86 Collecting iniconfig>=1 (from pytest==8.4.1->-r requirements.txt (line 5))
+#25 45.88   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#25 45.99 Collecting packaging>=20 (from pytest==8.4.1->-r requirements.txt (line 5))
+#25 46.22   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#25 46.26 Collecting pluggy<2,>=1.5 (from pytest==8.4.1->-r requirements.txt (line 5))
+#25 46.50   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#25 46.66 Collecting pygments>=2.7.2 (from pytest==8.4.1->-r requirements.txt (line 5))
+#25 46.66   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+#25 46.79 Collecting anyio (from httpx==0.28.1->-r requirements.txt (line 6))
+#25 46.80   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#25 46.89 Collecting certifi (from httpx==0.28.1->-r requirements.txt (line 6))
+#25 46.89   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#25 46.93 Collecting httpcore==1.* (from httpx==0.28.1->-r requirements.txt (line 6))
+#25 46.94   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#25 46.99 Collecting idna (from httpx==0.28.1->-r requirements.txt (line 6))
+#25 47.00   Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+#25 47.58 Collecting psycopg-binary==3.2.9 (from psycopg[binary]==3.2.9->-r requirements.txt (line 4))
+#25 47.59   Downloading psycopg_binary-3.2.9-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.9 kB)
+#25 47.62 Collecting annotated-types>=0.6.0 (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.116.1->-r requirements.txt (line 1))
+#25 47.63   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#25 ...
+
+#26 [frontend 6/9] RUN npm ci --workspace frontend --no-fund --no-audit
+#26 51.06 
+#26 51.06 added 158 packages in 50s
+#26 51.06 npm notice
+#26 51.06 npm notice New major version of npm available! 11.21.3 -> 12.2.3
+#26 51.06 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#26 51.06 npm notice To update run: npm install -g npm@12.2.3
+#26 51.06 npm notice
+#26 DONE 51.3s
+
+#25 [search 4/5] RUN python -m venv /app/.venv && /app/.venv/bin/python -m pip install --no-cache-dir -r requirements.txt
+#25 ...
+
+#36 [frontend 7/9] COPY frontend frontend
+#36 DONE 0.1s
+
+#37 [frontend 8/9] RUN npm run build --workspace frontend
+#37 0.259 
+#37 0.259 > build
+#37 0.259 > next build
+#37 0.259 
+#37 0.528 ▲ Next.js 16.5.0 (Turbopack)
+#37 0.586 ✓ Running next.config.ts took 57ms
+#37 0.602 
+#37 0.619   Creating an optimized production build ...
+#37 4.101 ✓ Compiled successfully in 3.5s
+#37 4.105   Running TypeScript ...
+#37 4.108 It looks like you're trying to use TypeScript but do not have the required package(s) installed.
+#37 4.108 Installing dependencies
+#37 4.108 
+#37 4.108 If you are not trying to use TypeScript, please remove the tsconfig.json file from your package root (and any TypeScript files in your app and pages directories).
+#37 4.108 
+#37 4.142 
+#37 4.143 Installing devDependencies (npm):
+#37 4.144 - typescript
+#37 4.145 
+#37 ...
+
+#25 [search 4/5] RUN python -m venv /app/.venv && /app/.venv/bin/python -m pip install --no-cache-dir -r requirements.txt
+#25 53.34 Collecting pydantic-core==2.50.5 (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.116.1->-r requirements.txt (line 1))
+#25 53.35   Downloading pydantic_core-2.50.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#25 53.36 Collecting typing-inspection>=0.4.4 (from pydantic!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,!=2.1.0,<3.0.0,>=1.7.4->fastapi==0.116.1->-r requirements.txt (line 1))
+#25 53.38   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#25 53.44 Downloading fastapi-0.116.1-py3-none-any.whl (95 kB)
+#25 53.48    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 95.6/95.6 kB 2.5 MB/s eta 0:00:00
+#25 53.50 Downloading uvicorn-0.35.0-py3-none-any.whl (66 kB)
+#25 53.52    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.4/66.4 kB 3.4 MB/s eta 0:00:00
+#25 53.86 Downloading sqlalchemy-2.0.43-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+#25 55.41    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 2.1 MB/s eta 0:00:00
+#25 55.42 Downloading psycopg-3.2.9-py3-none-any.whl (202 kB)
+#25 55.44    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 202.7/202.7 kB 8.9 MB/s eta 0:00:00
+#25 55.46 Downloading pytest-8.4.1-py3-none-any.whl (365 kB)
+#25 55.50    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 365.5/365.5 kB 7.7 MB/s eta 0:00:00
+#25 55.51 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+#25 55.52    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.5/73.5 kB 12.9 MB/s eta 0:00:00
+#25 55.84 Downloading ruff-0.12.9-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.0 MB)
+#25 ...
+
+#37 [frontend 8/9] RUN npm run build --workspace frontend
+#37 7.763 
+#37 7.763 added 1 package, and audited 167 packages in 3s
+#37 7.763 
+#37 7.763 27 packages are looking for funding
+#37 7.763   run `npm fund` for details
+#37 7.764 
+#37 7.764 found 0 vulnerabilities
+#37 7.776 
+#37 10.61 tests/form.test.tsx(4,30): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+#37 10.63 Failed to type check.
+#37 10.63 
+#37 10.64 npm error Lifecycle script `build` failed with error:
+#37 10.64 npm error code 1
+#37 10.64 npm error path /app/frontend
+#37 10.64 npm error workspace @tripsphere/frontend
+#37 10.64 npm error location /app/frontend
+#37 10.64 npm error command failed
+#37 10.64 npm error command sh -c next build
+#37 ERROR: process "/bin/sh -c npm run build --workspace frontend" did not complete successfully: exit code: 1
+
+#25 [search 4/5] RUN python -m venv /app/.venv && /app/.venv/bin/python -m pip install --no-cache-dir -r requirements.txt
+#25 CANCELED
+------
+ > [frontend 8/9] RUN npm run build --workspace frontend:
+10.61 tests/form.test.tsx(4,30): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+10.63 Failed to type check.
+10.63 
+10.64 npm error Lifecycle script `build` failed with error:
+10.64 npm error code 1
+10.64 npm error path /app/frontend
+10.64 npm error workspace @tripsphere/frontend
+10.64 npm error location /app/frontend
+10.64 npm error command failed
+10.64 npm error command sh -c next build
+------
+frontend.Dockerfile:10
+
+--------------------
+
+   8 |     ENV NEXT_TELEMETRY_DISABLED=1
+
+   9 |     ENV API_ORIGIN=http://api:4100
+
+  10 | >>> RUN npm run build --workspace frontend
+
+  11 |     WORKDIR /app/frontend
+
+  12 |     USER node
+
+--------------------
+
+target frontend: failed to solve: process "/bin/sh -c npm run build --workspace frontend" did not complete successfully: exit code: 1
+
+
+
+View build details: docker-desktop://dashboard/build/default/default/ryo74hg48xmrarhrdf1plnu05
+
